@@ -1,0 +1,80 @@
+[
+ {
+  "id": "guide_anubis_ebox",
+  "side": "T",
+  "type": "smoke",
+  "name": "Ruins → EBox",
+  "nameEn": "Ruins → EBox",
+  "jump": true,
+  "input": {
+   "button": "primary"
+  },
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -1267.967529,
+   "y": -312.916748,
+   "z": 4.07785
+  },
+  "ang": {
+   "pitch": -18.741842,
+   "yaw": 68.129768
+  },
+  "dest": {
+   "x": -924.340515,
+   "y": 323.880402,
+   "z": -53.96875
+  },
+  "thr": 45,
+  "destination": "EBox",
+  "guide": {
+   "url": "https://www.cs2util.com/anubis/smoke/e-box-one-way-smoke-from-ruins",
+   "publisher": "CS2Util",
+   "tacticalClaim": "one-way",
+   "status": "Landing verified. No repeatable one-way observed from the examined positions."
+  },
+  "recipeHash": "8cc048950df126032b4e92d26506b56953e1458ace1c1ae97f59f018cdb02eb2"
+ },
+ {
+  "id": "guide_anubis_ninja",
+  "side": "T",
+  "type": "smoke",
+  "name": "Ruins → Ninja · край дыма",
+  "nameEn": "Ruins → Ninja · smoke edge",
+  "jump": true,
+  "input": {
+   "button": "primary"
+  },
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -1267.967529,
+   "y": -312.916748,
+   "z": 4.07785
+  },
+  "ang": {
+   "pitch": -23.55434,
+   "yaw": 65.022346
+  },
+  "dest": {
+   "x": -793.964294,
+   "y": 642.881836,
+   "z": 37.03125
+  },
+  "thr": 45,
+  "destination": "Ninja",
+  "sightline": {
+   "near": {"x": -711.96, "y": 769.88, "z": 36.05},
+   "far": {"x": -1233.96, "y": 769.88, "z": 0.05},
+   "ru": "После раскрытия дыма присядьте на PEEK и смотрите на OPPONENT. На краю дыма видимость меняется. Соперник может увидеть часть вашей модели.",
+   "en": "After the smoke blooms, crouch at PEEK and look toward OPPONENT. Visibility varies at the edge. Parts of your model can show."
+  },
+  "guide": {
+   "url": "https://www.cs2util.com/anubis/smoke/ninja-one-way-smoke-from-ruins",
+   "publisher": "CS2Util",
+   "tacticalClaim": "one-way",
+   "status": "A crouching player can obtain a brief partial visibility advantage at the marked smoke edge. Full concealment was not repeatable."
+  },
+  "recipeHash": "bf65c3c28475d5d96aef3f940a5051224c8a3f4c6044f7b1ef29bfb2e0b7840a"
+ }
+]

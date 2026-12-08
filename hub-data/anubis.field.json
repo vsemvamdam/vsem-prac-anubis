@@ -1,0 +1,566 @@
+{
+ "excluded": {
+  "v71d58f34": "Молотов Inside Double Doors повторно достиг цели. В двух независимых контрольных прогонах движок зарегистрировал molotov_detonate, а возгорания inferno_startburn не последовало."
+ },
+ "stations": [
+  {
+   "zone": "T-Spawn",
+   "pos": {
+    "x": -416.0,
+    "y": -1696.0,
+    "z": 2.031
+   },
+   "yaw": 90
+  },
+  {
+   "zone": "CT-Spawn",
+   "pos": {
+    "x": -400.0,
+    "y": 2192.0,
+    "z": 25.031252
+   },
+   "yaw": -90
+  },
+  {
+   "zone": "A-Site",
+   "pos": {
+    "x": 1233.5814208984375,
+    "y": 1686.14599609375,
+    "z": -149.96875
+   },
+   "yaw": 74.16389465332031,
+   "callout": "BombsiteA"
+  },
+  {
+   "zone": "B-Site",
+   "pos": {
+    "x": -977.7227172851562,
+    "y": 533.1052856445312,
+    "z": 0.03125143051147461
+   },
+   "yaw": -41.03187561035156,
+   "callout": "BombsiteB"
+  },
+  {
+   "zone": "Mid",
+   "pos": {
+    "x": 290.8336181640625,
+    "y": 1367.533935546875,
+    "z": -28.96875
+   },
+   "yaw": -116.49971008300781,
+   "callout": "Middle"
+  },
+  {
+   "zone": "Retake",
+   "pos": {
+    "x": -476.0,
+    "y": 2216.0,
+    "z": 25.031251907348633
+   },
+   "yaw": -55.76591491699219,
+   "callout": "CTSideUpper"
+  },
+  {
+   "zone": "Execute",
+   "pos": {
+    "x": -1285.3817138671875,
+    "y": -21.44976806640625,
+    "z": 0.5105953216552734
+   },
+   "yaw": 137.6185302734375,
+   "callout": "OutsideLong"
+  },
+  {
+   "zone": "Mid Control",
+   "pos": {
+    "x": 118.18035125732422,
+    "y": 508.32330322265625,
+    "z": -31.96875
+   },
+   "yaw": 76.58810424804688,
+   "callout": "MidDoors"
+  },
+  {
+   "zone": "Anti-Rush",
+   "pos": {
+    "x": 832.9889526367188,
+    "y": 2047.291748046875,
+    "z": -39.96875
+   },
+   "yaw": -96.79435729980469,
+   "callout": "Heaven"
+  }
+ ],
+ "pads": [
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 3,
+   "origin": {
+    "x": -400.0,
+    "y": 2192.0,
+    "z": 32.0001
+   },
+   "floor": {
+    "x": -400.0,
+    "y": 2192.0,
+    "z": 25.031252
+   },
+   "num": 1
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 4,
+   "origin": {
+    "x": -560.0,
+    "y": 2192.0,
+    "z": 32.0
+   },
+   "floor": {
+    "x": -560.0,
+    "y": 2192.0,
+    "z": 25.031252
+   },
+   "num": 2
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 5,
+   "origin": {
+    "x": -476.0,
+    "y": 2216.0,
+    "z": 32.0
+   },
+   "floor": {
+    "x": -476.0,
+    "y": 2216.0,
+    "z": 25.031252
+   },
+   "num": 3
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 6,
+   "origin": {
+    "x": -608.0,
+    "y": 2120.0,
+    "z": 32.0
+   },
+   "floor": {
+    "x": -608.0,
+    "y": 2120.0,
+    "z": 16.056595
+   },
+   "num": 4
+  },
+  {
+   "side": "CT",
+   "priority": 0,
+   "sourceId": 7,
+   "origin": {
+    "x": -360.0,
+    "y": 2120.0,
+    "z": 32.0001
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 8,
+   "origin": {
+    "x": -432.0,
+    "y": 2268.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 1
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 9,
+   "origin": {
+    "x": -212.0,
+    "y": 2184.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 2
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 10,
+   "origin": {
+    "x": -576.0,
+    "y": 2252.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 3
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 11,
+   "origin": {
+    "x": -360.0,
+    "y": 2288.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 4
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 12,
+   "origin": {
+    "x": -192.0,
+    "y": 2336.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 13,
+   "origin": {
+    "x": -340.0,
+    "y": 2216.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 6
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 14,
+   "origin": {
+    "x": -628.0,
+    "y": 2208.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 7
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 15,
+   "origin": {
+    "x": -284.0,
+    "y": 2176.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 8
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 16,
+   "origin": {
+    "x": -672.0,
+    "y": 2152.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 9
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 17,
+   "origin": {
+    "x": -240.0,
+    "y": 2268.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 10
+  },
+  {
+   "side": "CT",
+   "priority": 1,
+   "sourceId": 18,
+   "origin": {
+    "x": -292.0,
+    "y": 2328.0,
+    "z": 32.0
+   },
+   "floor": null,
+   "num": 11
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 19,
+   "origin": {
+    "x": -176.0,
+    "y": -1696.0,
+    "z": 16.0
+   },
+   "floor": null,
+   "num": 1
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 20,
+   "origin": {
+    "x": -416.0,
+    "y": -1696.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -416.0,
+    "y": -1696.0,
+    "z": 2.031
+   },
+   "num": 1
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 21,
+   "origin": {
+    "x": -352.0,
+    "y": -1640.0,
+    "z": 16.0
+   },
+   "floor": null,
+   "num": 2
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 22,
+   "origin": {
+    "x": -234.0,
+    "y": -1503.08,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -234.0,
+    "y": -1503.079956,
+    "z": -11.96875
+   },
+   "num": 2
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 23,
+   "origin": {
+    "x": -154.0,
+    "y": -1503.08,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -154.0,
+    "y": -1503.079956,
+    "z": -11.96875
+   },
+   "num": 3
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 24,
+   "origin": {
+    "x": -384.0,
+    "y": -1552.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -384.0,
+    "y": -1552.0,
+    "z": -11.96875
+   },
+   "num": 4
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 25,
+   "origin": {
+    "x": -328.0,
+    "y": -1528.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -328.0,
+    "y": -1528.0,
+    "z": -11.96875
+   },
+   "num": 5
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 26,
+   "origin": {
+    "x": -264.0,
+    "y": -1560.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -264.0,
+    "y": -1560.0,
+    "z": -11.96875
+   },
+   "num": 6
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 27,
+   "origin": {
+    "x": -248.0,
+    "y": -1632.0,
+    "z": 16.0
+   },
+   "floor": null,
+   "num": 3
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 28,
+   "origin": {
+    "x": -144.0,
+    "y": -1568.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -144.0,
+    "y": -1568.0,
+    "z": -11.96875
+   },
+   "num": 7
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 29,
+   "origin": {
+    "x": -128.004,
+    "y": -1632.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -128.004028,
+    "y": -1632.0,
+    "z": -0.960938
+   },
+   "num": 8
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 30,
+   "origin": {
+    "x": -240.0,
+    "y": -1696.0,
+    "z": 16.0
+   },
+   "floor": null,
+   "num": 4
+  },
+  {
+   "side": "T",
+   "priority": 1,
+   "sourceId": 31,
+   "origin": {
+    "x": -352.0,
+    "y": -1696.0,
+    "z": 16.0
+   },
+   "floor": null,
+   "num": 5
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 32,
+   "origin": {
+    "x": -416.0,
+    "y": -1608.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -416.0,
+    "y": -1608.0,
+    "z": 2.03125
+   },
+   "num": 9
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 33,
+   "origin": {
+    "x": -304.0,
+    "y": -1608.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -304.0,
+    "y": -1608.0,
+    "z": -11.96875
+   },
+   "num": 10
+  },
+  {
+   "side": "T",
+   "priority": 0,
+   "sourceId": 34,
+   "origin": {
+    "x": -192.0,
+    "y": -1608.0,
+    "z": 16.0
+   },
+   "floor": {
+    "x": -192.0,
+    "y": -1608.0,
+    "z": -11.96875
+   },
+   "num": 11
+  }
+ ],
+ "sequences": {
+  "A Execute": [
+   "v2eba213b",
+   "v17ffc8a4",
+   "v1f027bc5"
+  ],
+  "B Execute": [
+   "vb52cda92",
+   "vd3be97f7",
+   "v1ad52023"
+  ],
+  "A Retake": [
+   "v43e1d072",
+   "v0404d0b2",
+   "vcbdf1086"
+  ],
+  "B Retake": [
+   "v4fe8c79f",
+   "v5b5dc074",
+   "v010a3492"
+  ]
+ },
+ "destinations": {
+  "v1a65b49c": "inside conn"
+ }
+}

@@ -1,0 +1,803 @@
+[
+ {
+  "id": "match_anubis_88660_03780",
+  "name": "HE · A Site → Main",
+  "nameEn": "HE · A Site → Main",
+  "side": "CT",
+  "type": "he",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1056.7899,
+   "y": 2045.2255,
+   "z": -191.9688
+  },
+  "ang": {
+   "pitch": -10.83493,
+   "yaw": -47.03281
+  },
+  "dest": {
+   "x": 1746.613,
+   "y": 1305.751,
+   "z": -142.057
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Main",
+  "source": {
+   "player": "donk",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 11,
+   "tick": 88660,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "damage": 115,
+    "opponentsHit": 3
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "8480eb497a87046d893a39e62b9917e511e84d6903d945e8af93193f2ff3a154"
+ },
+ {
+  "id": "match_anubis_17875_38565",
+  "name": "HE · B Site → Connector",
+  "nameEn": "HE · B Site → Connector",
+  "side": "CT",
+  "type": "he",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -983.2307,
+   "y": 785.8276,
+   "z": -3.9688
+  },
+  "ang": {
+   "pitch": 7.06215,
+   "yaw": -72.9887
+  },
+  "dest": {
+   "x": -787.711,
+   "y": 368.89,
+   "z": -53.969
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Connector",
+  "source": {
+   "player": "magixx",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 3,
+   "tick": 17875,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "damage": 34,
+    "opponentsHit": 2
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "cc28157691c55557a3784eea98e7d6757f40352428dd9322e3daa742aefa0693"
+ },
+ {
+  "id": "match_anubis_4300_78278",
+  "name": "Fire · Outside Long → B Site",
+  "nameEn": "Fire · Outside Long → B Site",
+  "side": "T",
+  "type": "molotov",
+  "jump": true,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -1267.9396,
+   "y": -314.6842,
+   "z": 5.7066
+  },
+  "ang": {
+   "pitch": -29.17213,
+   "yaw": 89.81598
+  },
+  "dest": {
+   "x": -980.036,
+   "y": 352.317,
+   "z": -23.0
+  },
+  "thr": 65,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "TeSeS",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 1,
+   "tick": 4300,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "damage": 25,
+    "opponentsHit": 1
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 5
+   }
+  },
+  "grenadeType": 2,
+  "recipeHash": "17cf95de80627f8e75029544275a218b19a62b6287b35ebedf1ffa44559b72d0"
+ },
+ {
+  "id": "match_anubis_88677_84775",
+  "name": "Flash · Walkway → Main",
+  "nameEn": "Flash · Walkway → Main",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 838.3864,
+   "y": 1503.2505,
+   "z": -87.9688
+  },
+  "ang": {
+   "pitch": -11.64584,
+   "yaw": 26.22437
+  },
+  "dest": {
+   "x": 1774.386,
+   "y": 1964.321,
+   "z": -59.426
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Main",
+  "source": {
+   "player": "SH1R0",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 11,
+   "tick": 88677,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 3,
+    "longestSeconds": 4.16
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "f4628f8673f85c31db57a90517fd71104ea7fd29877548b070bdf6cbc7296b30"
+ },
+ {
+  "id": "match_anubis_43673_62801",
+  "name": "Flash · Canal → Heaven",
+  "nameEn": "Flash · Canal → Heaven",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1233.1792,
+   "y": 549.1321,
+   "z": -75.9688
+  },
+  "ang": {
+   "pitch": -19.90311,
+   "yaw": 97.69833
+  },
+  "dest": {
+   "x": 1101.18,
+   "y": 1525.654,
+   "z": 82.702
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Heaven",
+  "source": {
+   "player": "m0NESY",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 6,
+   "tick": 43673,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 3,
+    "longestSeconds": 3.96
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "cc69845dbf66ab228edfae5d9ab829cd2ca6a53ce1415c13deef1cd53d761f03"
+ },
+ {
+  "id": "match_anubis_127741_62801",
+  "name": "Flash · Middle → Ruins",
+  "nameEn": "Flash · Middle → Ruins",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1.1062,
+   "y": 754.0593,
+   "z": 0.2665
+  },
+  "ang": {
+   "pitch": -28.63965,
+   "yaw": -115.27679
+  },
+  "dest": {
+   "x": -385.959,
+   "y": -65.638,
+   "z": 269.339
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "Ruins",
+  "source": {
+   "player": "m0NESY",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 15,
+   "tick": 127741,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 2,
+    "longestSeconds": 1.64
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "03fdf4d7aac682ee2a9d1caac9b878632655242e1ab2fab2fdb03535bf3ce7dc"
+ },
+ {
+  "id": "match_anubis_136691_62801",
+  "name": "Flash · Walkway → Main",
+  "nameEn": "Flash · Walkway → Main",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 731.3671,
+   "y": 1337.7487,
+   "z": -87.9688
+  },
+  "ang": {
+   "pitch": -15.98956,
+   "yaw": 21.67397
+  },
+  "dest": {
+   "x": 1674.58,
+   "y": 1712.597,
+   "z": 9.955
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Main",
+  "source": {
+   "player": "m0NESY",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 16,
+   "tick": 136691,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.95
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "d53aeef20c85b7b9c5b1b3570a2e9d5128ad5c26f957a6e91e78f57885432f9b"
+ },
+ {
+  "id": "match_anubis_79200_83378",
+  "name": "Flash · Street → Main",
+  "nameEn": "Flash · Street → Main",
+  "side": "T",
+  "type": "flash",
+  "jump": true,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 1316.996,
+   "y": -273.0626,
+   "z": -23.9688
+  },
+  "ang": {
+   "pitch": 1.38599,
+   "yaw": 79.05795
+  },
+  "dest": {
+   "x": 1525.984,
+   "y": 807.69,
+   "z": 240.225
+  },
+  "thr": 58,
+  "input": {
+   "crouch": true,
+   "button": "primary"
+  },
+  "destination": "Main",
+  "source": {
+   "player": "NiKo",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 10,
+   "tick": 79200,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.9
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "0fcf28f9cc8e36851b3bd2c66c2f5bb6bee1a965691b58fd2fee51e0a5ce432d"
+ },
+ {
+  "id": "match_anubis_139538_78278",
+  "name": "Flash · Heaven → Main",
+  "nameEn": "Flash · Heaven → Main",
+  "side": "CT",
+  "type": "flash",
+  "jump": true,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 775.5776,
+   "y": 1951.4554,
+   "z": -39.9688
+  },
+  "ang": {
+   "pitch": -2.10114,
+   "yaw": 22.93808
+  },
+  "dest": {
+   "x": 1086.517,
+   "y": 2082.877,
+   "z": 131.346
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Main",
+  "source": {
+   "player": "TeSeS",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 16,
+   "tick": 139538,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.67
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 3
+   }
+  },
+  "recipeHash": "f3c732178910d8965c827086f9d5efa2fac743c6eb1e4d76432bb13b26e29f72"
+ },
+ {
+  "id": "match_anubis_87127_84775",
+  "name": "Flash · Walkway → Canal",
+  "nameEn": "Flash · Walkway → Canal",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 893.9062,
+   "y": 1661.1442,
+   "z": -59.9688
+  },
+  "ang": {
+   "pitch": -21.1868,
+   "yaw": -64.24221
+  },
+  "dest": {
+   "x": 1243.66,
+   "y": 794.138,
+   "z": 134.637
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Canal",
+  "source": {
+   "player": "SH1R0",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 11,
+   "tick": 87127,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.45
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "23548a099d7f5791bbdec1e272b805a4855513d5a14abebc51f298c6f58962d4"
+ },
+ {
+  "id": "match_anubis_78539_13168",
+  "name": "Flash · Middle → Bridge",
+  "nameEn": "Flash · Middle → Bridge",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 391.9662,
+   "y": 1623.9688,
+   "z": -13.9688
+  },
+  "ang": {
+   "pitch": -12.81487,
+   "yaw": -114.58534
+  },
+  "dest": {
+   "x": -32.483,
+   "y": 695.732,
+   "z": 48.688
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Bridge",
+  "source": {
+   "player": "tN1R",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 10,
+   "tick": 78539,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.3
+   },
+   "aliveAtThrow": {
+    "own": 4,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "c3c213eff14496fc4f40e1f3e0e67e56cc775ba0e2eb4ba856fc36d62345abde"
+ },
+ {
+  "id": "match_anubis_48223_38565",
+  "name": "Flash · Back of B → Ruins",
+  "nameEn": "Flash · Back of B → Ruins",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -778.2476,
+   "y": 755.9621,
+   "z": 35.0312
+  },
+  "ang": {
+   "pitch": -11.64894,
+   "yaw": -150.84058
+  },
+  "dest": {
+   "x": -1689.392,
+   "y": 247.582,
+   "z": 63.622
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Ruins",
+  "source": {
+   "player": "magixx",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 7,
+   "tick": 48223,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 3.1
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "722dc793c7add4c0225c03ad70910d78b620770b2d048f9310a502c59a0da645"
+ },
+ {
+  "id": "match_anubis_49376_80877",
+  "name": "Flash · Walkway → Mid Doors",
+  "nameEn": "Flash · Walkway → Mid Doors",
+  "side": "CT",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 552.3324,
+   "y": 1366.9854,
+   "z": -55.621
+  },
+  "ang": {
+   "pitch": -7.99255,
+   "yaw": -138.01437
+  },
+  "dest": {
+   "x": -141.496,
+   "y": 742.578,
+   "z": 15.702
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Mid Doors",
+  "source": {
+   "player": "zont1x",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 7,
+   "tick": 49376,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 1.95
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "93806642af36233f578f7a2eec69e06e59823877f2350356e0ed187bc97b91de"
+ },
+ {
+  "id": "match_anubis_122289_84775",
+  "name": "Flash · Canal → Connector",
+  "nameEn": "Flash · Canal → Connector",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 281.94,
+   "y": 154.0591,
+   "z": -188.8336
+  },
+  "ang": {
+   "pitch": -12.2865,
+   "yaw": -179.08401
+  },
+  "dest": {
+   "x": -677.216,
+   "y": 138.72,
+   "z": -80.687
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "Connector",
+  "source": {
+   "player": "SH1R0",
+   "team": "Spirit",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 14,
+   "tick": 122289,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 1.02
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 4
+   }
+  },
+  "recipeHash": "12cbad9e77fdb0f07018677dff258d1387cd7d7d4ee69a03bfb00226bdd4083a"
+ },
+ {
+  "id": "match_anubis_50275_62801",
+  "name": "Flash · Canal → A Site",
+  "nameEn": "Flash · Canal → A Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": 732.0327,
+   "y": 520.0312,
+   "z": -151.9688
+  },
+  "ang": {
+   "pitch": -6.68655,
+   "yaw": 29.3208
+  },
+  "dest": {
+   "x": 1609.262,
+   "y": 1012.732,
+   "z": -132.157
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "A Site",
+  "source": {
+   "player": "m0NESY",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 7,
+   "tick": 50275,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 0.75
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "7c3b84f48314e9f7298849dc8639c51b0fc28bc81698e2bd174b4deb603c2c12"
+ },
+ {
+  "id": "match_anubis_18022_62801",
+  "name": "Flash · Outside Long → B Site",
+  "nameEn": "Flash · Outside Long → B Site",
+  "side": "T",
+  "type": "flash",
+  "jump": false,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "pos": {
+   "x": -1726.8169,
+   "y": -146.943,
+   "z": 32.0312
+  },
+  "ang": {
+   "pitch": -32.99126,
+   "yaw": 82.19971
+  },
+  "dest": {
+   "x": -1645.546,
+   "y": 397.529,
+   "z": 135.173
+  },
+  "thr": 58,
+  "input": {
+   "crouch": false,
+   "button": "primary"
+  },
+  "destination": "B Site",
+  "source": {
+   "player": "m0NESY",
+   "team": "Falcons",
+   "match": "Spirit vs Falcons",
+   "event": "IEM Rio 2026",
+   "round": 3,
+   "tick": 18022,
+   "date": "2026-04-14",
+   "url": "https://www.hltv.org/matches/2393226/spirit-vs-falcons-iem-rio-2026",
+   "demo": "https://huggingface.co/datasets/blanchon/opencs2_dataset_demo/blob/main/demos/shard-europe-17bc5760/2393226/spirit-vs-falcons-m1-anubis.dem",
+   "effect": {
+    "opponentsFlashed": 1,
+    "longestSeconds": 0.73
+   },
+   "aliveAtThrow": {
+    "own": 5,
+    "opponents": 5
+   }
+  },
+  "recipeHash": "fad96e54600db123dbcecbaf69a942ef1379e26530e59f245049f238e7a8f878"
+ }
+]

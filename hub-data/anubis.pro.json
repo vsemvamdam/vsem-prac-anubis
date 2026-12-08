@@ -1,0 +1,2519 @@
+[
+ {
+  "id": "pro_anubis_36",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Shallow Stairs · CT spawn 2",
+  "nameEn": "Shallow Stairs · CT spawn 2",
+  "pos": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -38.420898,
+   "yaw": -63.691521
+  },
+  "dest": {
+   "x": 713.8107299804688,
+   "y": 56.85014343261719,
+   "z": -149.96875
+  },
+  "releasePoint": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 59.921875
+  },
+  "destination": "Shallow Stairs",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "Prism",
+   "round": 22,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/anubis/shallow-stairs/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 34
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 89
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 34
+  },
+  "recipeHash": "4c463118182b7ea01b5b842c4dc983683801a152a5572932a4eab2fdb93058c1",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_150",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Stairs · CT spawn 2",
+  "nameEn": "Stairs · CT spawn 2",
+  "pos": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -39.38324,
+   "yaw": -62.680435
+  },
+  "dest": {
+   "x": 799.584228515625,
+   "y": -130.2000732421875,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 61.796875
+  },
+  "destination": "Stairs",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "Chucky",
+   "round": 23,
+   "event": "HyperX Retake Season 12",
+   "url": "https://setpos.gg/anubis/stairs/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 53
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 73
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 53
+  },
+  "recipeHash": "b704c205c4528f28b8dfeb394908d765338c72ae269566a078a26ee2b7452b53",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_181",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Canal · CT spawn 2",
+  "nameEn": "Canal · CT spawn 2",
+  "pos": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -32.768784,
+   "yaw": -72.644691
+  },
+  "dest": {
+   "x": 373.72613525390625,
+   "y": 307.6461486816406,
+   "z": -149.96875
+  },
+  "releasePoint": {
+   "x": -400.0,
+   "y": 2192.0,
+   "z": 68.59375
+  },
+  "destination": "Canal",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "S1ren",
+   "round": 12,
+   "event": "Thunderpick World Championship 2026",
+   "url": "https://setpos.gg/anubis/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 6
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 127
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "296c175a7f238a0d6424c4c5a948a4ab5100cf6dadb8aed922ef58c5d985ed85",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_34",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Shallow Stairs · CT spawn 3",
+  "nameEn": "Shallow Stairs · CT spawn 3",
+  "pos": {
+   "x": -476.0,
+   "y": 2216.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -28.511932,
+   "yaw": -62.227936
+  },
+  "dest": {
+   "x": 723.173095703125,
+   "y": 57.1801643371582,
+   "z": -149.96875
+  },
+  "releasePoint": {
+   "x": -476.0,
+   "y": 2216.0,
+   "z": 66.609375
+  },
+  "destination": "Shallow Stairs",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "Fessor",
+   "round": 23,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/anubis/shallow-stairs/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 30
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 102
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "65487ea7398a6633350657e63125f65542ce67b51560ee64353b5a3818fec91b",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_73",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Stairs · CT spawn 3",
+  "nameEn": "Stairs · CT spawn 3",
+  "pos": {
+   "x": -476.0,
+   "y": 2216.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -28.234528,
+   "yaw": -60.652084
+  },
+  "dest": {
+   "x": 858.2398681640625,
+   "y": -156.93594360351562,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -476.0,
+   "y": 2216.0,
+   "z": 57.859375
+  },
+  "destination": "Stairs",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "alpha",
+   "round": 8,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/anubis/stairs/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 30
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 44
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 44
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 56
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 56
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 30
+  },
+  "recipeHash": "2f8e408d20d0e058471da8225449db9fbe99455fe9f70cc18acaca0b41517914",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_149",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Carpets · CT spawn 3",
+  "nameEn": "Carpets · CT spawn 3",
+  "pos": {
+   "x": -476.0,
+   "y": 2216.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -31.416092,
+   "yaw": -45.648193
+  },
+  "dest": {
+   "x": 1375.9052734375,
+   "y": 549.6382446289062,
+   "z": 2.03125
+  },
+  "releasePoint": {
+   "x": -472.82861328125,
+   "y": 2212.757568359375,
+   "z": 64.3125
+  },
+  "destination": "Carpets",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "sickaf",
+   "round": 9,
+   "event": "LeonBet Masters Season 1",
+   "url": "https://setpos.gg/anubis/carpets/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 15
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 55
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 55
+  },
+  "recipeHash": "0e2d46a743177c65144bfda5798c3f35025ae539de37cfaba15c0b4cefdf441e",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_35",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Shallow Stairs · CT spawn 4",
+  "nameEn": "Shallow Stairs · CT spawn 4",
+  "pos": {
+   "x": -560.0,
+   "y": 2192.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -27.266693,
+   "yaw": -59.998741
+  },
+  "dest": {
+   "x": 748.5508422851562,
+   "y": 70.43791198730469,
+   "z": -149.96875
+  },
+  "releasePoint": {
+   "x": -560.0,
+   "y": 2192.0,
+   "z": 59.015625
+  },
+  "destination": "Shallow Stairs",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "KSCERATO",
+   "round": 17,
+   "event": "StarLadder StarSeries Fall 2026",
+   "url": "https://setpos.gg/anubis/shallow-stairs/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 33
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 33
+  },
+  "recipeHash": "5418228dc6b73dc6a0a654235b3d82bb75b12298dc6e1f751b6dba799700ff8a",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_176",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Stairs · CT spawn 4",
+  "nameEn": "Stairs · CT spawn 4",
+  "pos": {
+   "x": -560.0,
+   "y": 2192.0,
+   "z": 25.031252
+  },
+  "ang": {
+   "pitch": -35.585052,
+   "yaw": -59.181633
+  },
+  "dest": {
+   "x": 804.126953125,
+   "y": -77.24009704589844,
+   "z": -101.96873474121094
+  },
+  "releasePoint": {
+   "x": -560.0,
+   "y": 2192.0,
+   "z": 53.65625
+  },
+  "destination": "Stairs",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "Smash",
+   "round": 10,
+   "event": "Digital Crusade DraculaN Season 7",
+   "url": "https://setpos.gg/anubis/stairs/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 10
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 74
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 10
+  },
+  "recipeHash": "e1145d5863286a6a7151b554b281b6734bb02da3eae204c310569093896223f9",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_91",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Stairs · CT spawn 5",
+  "nameEn": "Stairs · CT spawn 5",
+  "pos": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 16.056595
+  },
+  "ang": {
+   "pitch": -25.822678,
+   "yaw": -57.320137
+  },
+  "dest": {
+   "x": 845.5763549804688,
+   "y": -168.97259521484375,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 59.40625
+  },
+  "destination": "Stairs",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "insani",
+   "round": 14,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/anubis/stairs/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 8
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 122
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "ee8a395742a96932b12498e4950926eb017dd769d5798c1c360a71e8da9c724f",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_160",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Window · CT spawn 5",
+  "nameEn": "Window · CT spawn 5",
+  "pos": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 16.056595
+  },
+  "ang": {
+   "pitch": -33.247375,
+   "yaw": -54.309196
+  },
+  "dest": {
+   "x": 133.8570556640625,
+   "y": 418.6709899902344,
+   "z": -29.96875
+  },
+  "releasePoint": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 46.625
+  },
+  "destination": "Window",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "MisteM",
+   "round": 23,
+   "event": "ROG JOURNEY Autumn 2026",
+   "url": "https://setpos.gg/anubis/window/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 13
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 105
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 13
+  },
+  "recipeHash": "6727d7762f0ede2259d64a123c6fed89e86abeaf3325c723aede4824a7b594e2",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_168",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Shallow Stairs · CT spawn 5",
+  "nameEn": "Shallow Stairs · CT spawn 5",
+  "pos": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 16.056595
+  },
+  "ang": {
+   "pitch": -30.353516,
+   "yaw": -58.137245
+  },
+  "dest": {
+   "x": 744.54052734375,
+   "y": 52.1942024230957,
+   "z": -149.96875
+  },
+  "releasePoint": {
+   "x": -608.0,
+   "y": 2120.0,
+   "z": 47.546875
+  },
+  "destination": "Shallow Stairs",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "Zero",
+   "round": 20,
+   "event": "ESL Pro League Season 24",
+   "url": "https://setpos.gg/anubis/shallow-stairs/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "ctrl",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 26
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "ctrl"
+    ],
+    "ms": 66
+   }
+  ],
+  "technique": "Crouched jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": true,
+   "jumpLeadMs": 26
+  },
+  "recipeHash": "8b240a9c3a25f9777b413fade827eaf4d44929b22be08d27dafa50ba7b089b83",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_61",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 1",
+  "nameEn": "Conn · T spawn 1",
+  "pos": {
+   "x": -416.0,
+   "y": -1608.0,
+   "z": 2.03125
+  },
+  "ang": {
+   "pitch": -36.128204,
+   "yaw": 97.228668
+  },
+  "dest": {
+   "x": -728.6403198242188,
+   "y": 57.89051818847656,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -416.45703125,
+   "y": -1604.38818359375,
+   "z": 33.140625
+  },
+  "destination": "Conn",
+  "sourcePad": "t1",
+  "source": {
+   "player": "LNZ",
+   "round": 5,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/anubis/conn/t1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 30
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 54
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 58
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 30
+  },
+  "recipeHash": "e78ec7b8c24b2444ed6d74a37cfbc7b9ea3446b43a8bf0acfef72948ca0a4ed0",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_130",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 1",
+  "nameEn": "Outside Conn · T spawn 1",
+  "pos": {
+   "x": -416.0,
+   "y": -1608.0,
+   "z": 2.03125
+  },
+  "ang": {
+   "pitch": -39.142227,
+   "yaw": 93.539673
+  },
+  "dest": {
+   "x": -412.08258056640625,
+   "y": 51.7554817199707,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -416.0,
+   "y": -1608.0,
+   "z": 32.015625
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t1",
+  "source": {
+   "player": "m1QUSE",
+   "round": 5,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/anubis/outside-conn/t1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 35
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 35
+  },
+  "recipeHash": "13fa772eddf3fb129a9887c4692bee2731617e01b53b1a82922034be2a4bf52f",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_162",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 10",
+  "nameEn": "Conn · T spawn 10",
+  "pos": {
+   "x": -144.0,
+   "y": -1568.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -40.040359,
+   "yaw": 109.318787
+  },
+  "dest": {
+   "x": -596.410400390625,
+   "y": 80.01094055175781,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -145.1339111328125,
+   "y": -1564.7528076171875,
+   "z": 21.890625
+  },
+  "destination": "Conn",
+  "sourcePad": "t10",
+  "source": {
+   "player": "Ex1st",
+   "round": 24,
+   "event": "Stake Pulse Beat III",
+   "url": "https://setpos.gg/anubis/conn/t10"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "ctrl",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "ctrl",
+     "jump"
+    ],
+    "ms": 8
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 32
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "ctrl"
+    ],
+    "ms": 86
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "ctrl"
+    ],
+    "ms": 100
+   }
+  ],
+  "technique": "Crouched w-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": true,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 32
+  },
+  "recipeHash": "1704274397158c2eb34192e8907c29a6512dfaff1e4323a384b946b11e74b420",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_71",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 11",
+  "nameEn": "Outside Conn · T spawn 11",
+  "pos": {
+   "x": -128.004028,
+   "y": -1632.0,
+   "z": -0.960938
+  },
+  "ang": {
+   "pitch": -11.0186,
+   "yaw": 100.994568
+  },
+  "dest": {
+   "x": -404.1795654296875,
+   "y": 147.85104370117188,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -128.0040283203125,
+   "y": -1632.0,
+   "z": 35.25
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t11",
+  "source": {
+   "player": "kelieN",
+   "round": 15,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/anubis/outside-conn/t11"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 50
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 126
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 50
+  },
+  "recipeHash": "8cd04e50b0ce5a294c076ad20c46987cfb38b6ee86d24f4b122ec0350359a29e",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_151",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 11",
+  "nameEn": "Mid · T spawn 11",
+  "pos": {
+   "x": -128.004028,
+   "y": -1632.0,
+   "z": -0.960938
+  },
+  "ang": {
+   "pitch": -11.506119,
+   "yaw": 89.967712
+  },
+  "dest": {
+   "x": -126.58556365966797,
+   "y": 888.2982788085938,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -128.0040283203125,
+   "y": -1632.0,
+   "z": 27.515625
+  },
+  "destination": "Mid",
+  "sourcePad": "t11",
+  "source": {
+   "player": "bonce",
+   "round": 24,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t11"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 24
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 24
+  },
+  "recipeHash": "b705f5baa39a1fcb857edbe72342403213dce92266b9e85743530d92410b50f4",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_161",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 11",
+  "nameEn": "Conn · T spawn 11",
+  "pos": {
+   "x": -128.004028,
+   "y": -1632.0,
+   "z": -0.960938
+  },
+  "ang": {
+   "pitch": -37.397797,
+   "yaw": 106.433136
+  },
+  "dest": {
+   "x": -765.399169921875,
+   "y": 81.4701156616211,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -128.07855224609375,
+   "y": -1627.1011962890625,
+   "z": 37.125
+  },
+  "destination": "Conn",
+  "sourcePad": "t11",
+  "source": {
+   "player": "apEX",
+   "round": 18,
+   "event": "ESL Pro League Season 24",
+   "url": "https://setpos.gg/anubis/conn/t11"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 53
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 75
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 107
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 53
+  },
+  "recipeHash": "7b56e763b2525860247e07a60bd858274ae1b0e383d2d13929228126f972dbca",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_62",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 2",
+  "nameEn": "Conn · T spawn 2",
+  "pos": {
+   "x": -416.0,
+   "y": -1696.0,
+   "z": 2.03125
+  },
+  "ang": {
+   "pitch": -36.800766,
+   "yaw": 97.084106
+  },
+  "dest": {
+   "x": -699.2218017578125,
+   "y": 53.91426086425781,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -416.7591552734375,
+   "y": -1689.896240234375,
+   "z": 46.734375
+  },
+  "destination": "Conn",
+  "sourcePad": "t2",
+  "source": {
+   "player": "MisteM",
+   "round": 27,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/anubis/conn/t2"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 6
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 127
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 131
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "43f3ff326fca70d6ffbc4931ea368a96bf019d65ffc011baf7790ec87d851b89",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_72",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 2",
+  "nameEn": "Outside Conn · T spawn 2",
+  "pos": {
+   "x": -416.0,
+   "y": -1696.0,
+   "z": 2.03125
+  },
+  "ang": {
+   "pitch": -9.845123,
+   "yaw": 90.614899
+  },
+  "dest": {
+   "x": -441.1145935058594,
+   "y": 44.161964416503906,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -416.0,
+   "y": -1696.0,
+   "z": 31.015625
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t2",
+  "source": {
+   "player": "donk",
+   "round": 26,
+   "event": "",
+   "url": "https://setpos.gg/anubis/outside-conn/t2"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 10
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 10
+  },
+  "recipeHash": "3b042af851f2390cda18e8dcc72a59c1ebc793a4ad0d8ad64723a44699357f95",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_145",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 2",
+  "nameEn": "Mid · T spawn 2",
+  "pos": {
+   "x": -416.0,
+   "y": -1696.0,
+   "z": 2.03125
+  },
+  "ang": {
+   "pitch": -13.009872,
+   "yaw": 81.842316
+  },
+  "dest": {
+   "x": -52.166629791259766,
+   "y": 842.2272338867188,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -416.0,
+   "y": -1696.0,
+   "z": 32.015625
+  },
+  "destination": "Mid",
+  "sourcePad": "t2",
+  "source": {
+   "player": "Damsi",
+   "round": 2,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t2"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 8
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 8
+  },
+  "recipeHash": "417f7b0d80d9817207454589ef8a14e79816b0e56892cd9b2bf7455a722bc684",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_59",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 3",
+  "nameEn": "Conn · T spawn 3",
+  "pos": {
+   "x": -384.0,
+   "y": -1552.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -40.865021,
+   "yaw": 97.900208
+  },
+  "dest": {
+   "x": -710.5317993164062,
+   "y": 44.069820404052734,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -384.0,
+   "y": -1552.0,
+   "z": 17.953125
+  },
+  "destination": "Conn",
+  "sourcePad": "t3",
+  "source": {
+   "player": "Smash",
+   "round": 22,
+   "event": "HyperX Retake Season 12",
+   "url": "https://setpos.gg/anubis/conn/t3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 15
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 77
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 15
+  },
+  "recipeHash": "4925cfa447cc7a453b850a4008652d6e3442638e5b3761db6779032eb64989ab",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_63",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 4",
+  "nameEn": "Conn · T spawn 4",
+  "pos": {
+   "x": -328.0,
+   "y": -1528.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -40.4599,
+   "yaw": 99.720825
+  },
+  "dest": {
+   "x": -704.7096557617188,
+   "y": 45.24972152709961,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -328.0,
+   "y": -1528.0,
+   "z": 15.578125
+  },
+  "destination": "Conn",
+  "sourcePad": "t4",
+  "source": {
+   "player": "Aleksib",
+   "round": 6,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/anubis/conn/t4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 2
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 64
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 2
+  },
+  "recipeHash": "d94a938b58f48df79ad18324d7113f000873c2040fa0a97c2229c071edfd0bd6",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_142",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 4",
+  "nameEn": "Mid · T spawn 4",
+  "pos": {
+   "x": -328.0,
+   "y": -1528.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -10.120117,
+   "yaw": 84.725891
+  },
+  "dest": {
+   "x": -102.0682601928711,
+   "y": 870.293212890625,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -328.0,
+   "y": -1528.0,
+   "z": 18.796875
+  },
+  "destination": "Mid",
+  "sourcePad": "t4",
+  "source": {
+   "player": "bonce",
+   "round": 17,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 25
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 98
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 25
+  },
+  "recipeHash": "f37499e44a3dd25e5f451bdf3cba3acd916b32ef07926550c064abcb80f814f2",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_92",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 5",
+  "nameEn": "Outside Conn · T spawn 5",
+  "pos": {
+   "x": -304.0,
+   "y": -1608.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -7.414063,
+   "yaw": 92.121735
+  },
+  "dest": {
+   "x": -387.58172607421875,
+   "y": 48.20949935913086,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -304.0,
+   "y": -1608.0,
+   "z": 15.671875
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t5",
+  "source": {
+   "player": "snow",
+   "round": 7,
+   "event": "Circuit X Curitiba Season 3",
+   "url": "https://setpos.gg/anubis/outside-conn/t5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 20
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 98
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 20
+  },
+  "recipeHash": "cebce7518ccae7f29d2674a66909cbcd904882467fbb84a051906003648ca9b7",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_93",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 5",
+  "nameEn": "Conn · T spawn 5",
+  "pos": {
+   "x": -304.0,
+   "y": -1608.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -36.190002,
+   "yaw": 100.305847
+  },
+  "dest": {
+   "x": -692.9658813476562,
+   "y": 54.42373275756836,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -305.02301025390625,
+   "y": -1602.3660888671875,
+   "z": 33.78125
+  },
+  "destination": "Conn",
+  "sourcePad": "t5",
+  "source": {
+   "player": "R4DYX",
+   "round": 5,
+   "event": "Urban Riga Open Season 7",
+   "url": "https://setpos.gg/anubis/conn/t5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "shift",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 19
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "shift"
+    ],
+    "ms": 133
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 155
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "3d51b23a2c7acbfbbc18637be1fab0c903ba1d23ab3474ac0f2b022d1103343a",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_146",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 5",
+  "nameEn": "Mid · T spawn 5",
+  "pos": {
+   "x": -304.0,
+   "y": -1608.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -9.048615,
+   "yaw": 84.509918
+  },
+  "dest": {
+   "x": -68.53034973144531,
+   "y": 842.0809326171875,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -304.0,
+   "y": -1608.0,
+   "z": 29.15625
+  },
+  "destination": "Mid",
+  "sourcePad": "t5",
+  "source": {
+   "player": "jackasmo",
+   "round": 10,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/anubis/mid/t5"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 81
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 135
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 81
+  },
+  "recipeHash": "42f34765b478c730495d222e5511d80e0a2f3d7fbaf0a78049afd811d76ee5c4",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_60",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 6",
+  "nameEn": "Conn · T spawn 6",
+  "pos": {
+   "x": -264.0,
+   "y": -1560.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -35.829163,
+   "yaw": 101.668854
+  },
+  "dest": {
+   "x": -693.586669921875,
+   "y": 51.465641021728516,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -264.4759521484375,
+   "y": -1557.6864013671875,
+   "z": 11.65625
+  },
+  "destination": "Conn",
+  "sourcePad": "t6",
+  "source": {
+   "player": "LNZ",
+   "round": 4,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/anubis/conn/t6"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "ctrl"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "ctrl",
+     "jump"
+    ],
+    "ms": 21
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 24
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "ctrl",
+     "jump"
+    ],
+    "ms": 72
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "ctrl"
+    ],
+    "ms": 88
+   }
+  ],
+  "technique": "Crouched w-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": true,
+   "jumpLeadMs": 3
+  },
+  "recipeHash": "567e778cf0129fbea042a3cf5fb252427b9b4793b4335d66c37321631e13395a",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_96",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 6",
+  "nameEn": "Outside Conn · T spawn 6",
+  "pos": {
+   "x": -264.0,
+   "y": -1560.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -8.536041,
+   "yaw": 95.367493
+  },
+  "dest": {
+   "x": -472.1462097167969,
+   "y": 106.89860534667969,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -264.0,
+   "y": -1560.0,
+   "z": 25.09375
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t6",
+  "source": {
+   "player": "d1Ledez",
+   "round": 16,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/anubis/outside-conn/t6"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 65
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 88
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 65
+  },
+  "recipeHash": "55bf99884fcd39f31e4e8ea2bf2d318ccbebd3783ca54031e4fb9bac0609640d",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_143",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 6",
+  "nameEn": "Mid · T spawn 6",
+  "pos": {
+   "x": -264.0,
+   "y": -1560.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -14.981918,
+   "yaw": 85.094269
+  },
+  "dest": {
+   "x": -48.26625061035156,
+   "y": 898.4913330078125,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -264.0,
+   "y": -1560.0,
+   "z": 34.828125
+  },
+  "destination": "Mid",
+  "sourcePad": "t6",
+  "source": {
+   "player": "bonce",
+   "round": 18,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t6"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 75
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "b226ae2cd85283f75770ba15264bcba16e198dc90385072f3f1102d87a3c4e82",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_57",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 7",
+  "nameEn": "Conn · T spawn 7",
+  "pos": {
+   "x": -234.0,
+   "y": -1503.079956,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -37.184265,
+   "yaw": 104.997711
+  },
+  "dest": {
+   "x": -670.1072998046875,
+   "y": 34.66429901123047,
+   "z": -85.96875
+  },
+  "releasePoint": {
+   "x": -235.37628173828125,
+   "y": -1497.9420166015625,
+   "z": 27.1875
+  },
+  "destination": "Conn",
+  "sourcePad": "t7",
+  "source": {
+   "player": "Demho",
+   "round": 18,
+   "event": "Stake Pulse Beat III",
+   "url": "https://setpos.gg/anubis/conn/t7"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "shift"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "shift",
+     "jump"
+    ],
+    "ms": 34
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 104
+   }
+  ],
+  "technique": "Walking jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 70
+  },
+  "recipeHash": "c1ce514adc37ca682b3a0e2a1fd62f49d71361a311d1f48eaaa4996664299ffe",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_138",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 7",
+  "nameEn": "Mid · T spawn 7",
+  "pos": {
+   "x": -234.0,
+   "y": -1503.079956,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -17.817764,
+   "yaw": 86.235107
+  },
+  "dest": {
+   "x": -68.26710510253906,
+   "y": 831.8151245117188,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -234.0,
+   "y": -1503.0799560546875,
+   "z": 33.53125
+  },
+  "destination": "Mid",
+  "sourcePad": "t7",
+  "source": {
+   "player": "GeGo",
+   "round": 7,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t7"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 7
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 7
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 19
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 19
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 36
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 36
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 51
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 72
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 72
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "2842abefb249f8677d7479c42c188d95ec37f2b71d86138a9fabcab848280caf",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_94",
+  "side": "T",
+  "type": "smoke",
+  "name": "Outside Conn · T spawn 8",
+  "nameEn": "Outside Conn · T spawn 8",
+  "pos": {
+   "x": -192.0,
+   "y": -1608.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -9.679993,
+   "yaw": 95.697784
+  },
+  "dest": {
+   "x": -419.52386474609375,
+   "y": 72.41529846191406,
+   "z": -117.96875
+  },
+  "releasePoint": {
+   "x": -192.0,
+   "y": -1608.0,
+   "z": 19.140625
+  },
+  "destination": "Outside Conn",
+  "sourcePad": "t8",
+  "source": {
+   "player": "Magnojez",
+   "round": 21,
+   "event": "FISSURE Playground 3",
+   "url": "https://setpos.gg/anubis/outside-conn/t8"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 37
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 51
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 37
+  },
+  "recipeHash": "217f8c77870a7464bec934801958ee61ab5a5ec572a870165e73171ed90a4aa0",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_139",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid · T spawn 8",
+  "nameEn": "Mid · T spawn 8",
+  "pos": {
+   "x": -192.0,
+   "y": -1608.0,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -6.292084,
+   "yaw": 87.052246
+  },
+  "dest": {
+   "x": -69.12650299072266,
+   "y": 778.2544555664062,
+   "z": 2.2665443420410156
+  },
+  "releasePoint": {
+   "x": -192.0,
+   "y": -1608.0,
+   "z": 15.359375
+  },
+  "destination": "Mid",
+  "sourcePad": "t8",
+  "source": {
+   "player": "bonce",
+   "round": 18,
+   "event": "Tipsport Open Cup 2",
+   "url": "https://setpos.gg/anubis/mid/t8"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 19
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 112
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 19
+  },
+  "recipeHash": "8268b9e6ed4bac1926389fe3201609ee16221a3d0c3400dfd8f09bf457c84063",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_anubis_95",
+  "side": "T",
+  "type": "smoke",
+  "name": "Conn · T spawn 9",
+  "nameEn": "Conn · T spawn 9",
+  "pos": {
+   "x": -154.0,
+   "y": -1503.079956,
+   "z": -11.96875
+  },
+  "ang": {
+   "pitch": -35.574066,
+   "yaw": 105.327637
+  },
+  "dest": {
+   "x": -755.7808227539062,
+   "y": 67.61746215820312,
+   "z": -93.96875
+  },
+  "releasePoint": {
+   "x": -154.95458984375,
+   "y": -1499.6083984375,
+   "z": 17.953125
+  },
+  "destination": "Conn",
+  "sourcePad": "t9",
+  "source": {
+   "player": "DAN9ARMATURA",
+   "round": 16,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/anubis/conn/t9"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 29
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 69
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 29
+  },
+  "recipeHash": "8e2a03ca6a899a2490e6d891571d055056b597413c4ebf0a6992b81796ad5ab2",
+  "sourceDifficulty": "simple"
+ }
+]

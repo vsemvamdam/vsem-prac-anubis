@@ -1,0 +1,4901 @@
+{
+  "map": "anubis",
+  "title": "Anubis",
+  "lineups": [
+    {
+      "id": "v43e1d072",
+      "name": "Retake smoke A main",
+      "nameEn": "Retake smoke A main",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 141.031,
+        "y": 732.052,
+        "z": -30.747
+      },
+      "ang": {
+        "pitch": -63.083,
+        "yaw": 20.241
+      },
+      "dest": {
+        "x": 1731.193,
+        "y": 1318.412,
+        "z": -147.205
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "43e1d072-351c-40f2-9c86-6062a7b12580",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "6dd999210fadcd13588fbd8ffb3ae363e90d8798569d27526d0aeaf3f08200f1",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v4fe8c79f",
+      "name": "Retake smoke B connector",
+      "nameEn": "Retake smoke B connector",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "Зажмите ЛКМ. Начните шаг W. Через 176 мс прыгните и отпустите ЛКМ.",
+      "pos": {
+        "x": -368.945,
+        "y": 2360.895,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -17.919,
+        "yaw": -126.567
+      },
+      "dest": {
+        "x": -854.936,
+        "y": 300.718,
+        "z": -53.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "4fe8c79f-d82b-4492-aa01-95f7afdbcf60",
+      "manualOnly": true,
+      "recipeHash": "3168d38a7b59dfd3af61f61c9c146088c0c8996d93de2b0d12e35f721bc6b6fa",
+      "physicsProtocol": "upright-1",
+      "input": {
+        "button": "primary",
+        "move": "forward",
+        "moveMs": 176,
+        "jumpLeadMs": 24
+      }
+    },
+    {
+      "id": "v5b5dc074",
+      "name": "Retake smoke B main",
+      "nameEn": "Retake smoke B main",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "Aim top left side of the ruin",
+      "pos": {
+        "x": -368.945,
+        "y": 2360.895,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -29.608,
+        "yaw": -119.122
+      },
+      "dest": {
+        "x": -1600.979,
+        "y": 384.545,
+        "z": 2.031
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "5b5dc074-1298-4a0d-bf22-6bb346e13d36",
+      "recipeHash": "15a6cf0896869b758c20471b02126715de54ebf0836b11a76184631edd786cc0",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vbd1d9a5b",
+      "name": "Smoke A Main from Beach",
+      "nameEn": "Smoke A Main from Beach",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": 540.647,
+        "y": 2065.638,
+        "z": -54.25
+      },
+      "ang": {
+        "pitch": -19.946,
+        "yaw": -27.362
+      },
+      "dest": {
+        "x": 1664.9,
+        "y": 1363.795,
+        "z": -149.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "bd1d9a5b-6625-4f6e-8494-c7b9e77399de",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "af50412e6fc63f234f9949c7fe90f1549ec93a8686567fa9fe1dfb3680cc4d46",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vb5fdb62b",
+      "name": "Smoke A Main from CT Spawn",
+      "nameEn": "Smoke A Main from CT Spawn",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": -607.925,
+        "y": 2270.96,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -16.137,
+        "yaw": -37.077
+      },
+      "dest": {
+        "x": 1319.839,
+        "y": 824.365,
+        "z": -149.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "b5fdb62b-b2d8-45a5-a185-72d61b9a0660",
+      "recipeHash": "bf1914f9043402c01772688d3e4c33806ce8e6f86693c41e56b8304093d19ab7",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vdcaf6d87",
+      "name": "Smoke B Main from CT",
+      "nameEn": "Smoke B Main from CT",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": -995.68,
+        "y": 1860.734,
+        "z": 48.031
+      },
+      "ang": {
+        "pitch": -64.552,
+        "yaw": -111.224
+      },
+      "dest": {
+        "x": -1580.186,
+        "y": 352.804,
+        "z": 2.033
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "dcaf6d87-41e1-41a7-b946-e09748d13a2b",
+      "recipeHash": "d1f65a0a75887946c82dd0772145eb359ceda04bedafc5164aaa71b68e84e357",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v2a95b038",
+      "name": "Smoke Conn from CT",
+      "nameEn": "Smoke Conn from CT",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "Aim at bottom left of triangle",
+      "pos": {
+        "x": -1063.236,
+        "y": 1999.059,
+        "z": 48.031
+      },
+      "ang": {
+        "pitch": -25.058,
+        "yaw": -99.22
+      },
+      "dest": {
+        "x": -921.33,
+        "y": 311.161,
+        "z": -53.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "2a95b038-2e29-45d6-8cd9-0e9f4fef6724",
+      "recipeHash": "a46d7c2dadbcb69da7197318bcc391795ae016b64c666bec674e8b24f80196ec",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vf1ba6701",
+      "name": "Smoke Rugs",
+      "nameEn": "Smoke Rugs",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 80 мс прыгните и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -607.969,
+        "y": 2270.969,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -21.857,
+        "yaw": -44.062
+      },
+      "dest": {
+        "x": 1396.867,
+        "y": 571.081,
+        "z": 2.031
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "f1ba6701-0bec-445a-8011-90071c1ff0b1",
+      "input": {
+        "move": "forward",
+        "moveMs": 80,
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 80 ms. Jump and release immediately.",
+      "recipeHash": "2bc00fd4b13bd1a36a7514ebeba0a5754763b2de052306c01fe8deae47d72a84",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": -597.58,
+        "y": 2260.92,
+        "z": 58.16
+      }
+    },
+    {
+      "id": "vdf3790c1",
+      "name": "Smoke T stairs · 1/2",
+      "nameEn": "Smoke T stairs",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "Wedge into corner",
+      "pos": {
+        "x": -543.176,
+        "y": 2270.971,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -29.427,
+        "yaw": -60.924
+      },
+      "dest": {
+        "x": 763.281,
+        "y": 75.73,
+        "z": -149.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "df3790c1-a56a-4899-94eb-75f5a04b631e",
+      "recipeHash": "a1a938b7c168afd79e5a0c3ffdcc3e3340c7673e8fb252c05a1efc591580c2bf",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v6ed4ce94",
+      "name": "Smoke T Stairs · 2/2",
+      "nameEn": "Smoke T Stairs",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": -607.967,
+        "y": 2270.967,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -29.007,
+        "yaw": -58.952
+      },
+      "dest": {
+        "x": 820.465,
+        "y": -106.0,
+        "z": -93.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "6ed4ce94-7c62-4b03-b6ec-6eae43bd53d6",
+      "recipeHash": "5622ad676c7a8bba9b6b0699d0e6883038618f667dbff8471e7b521d01a54ce7",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v32fdb010",
+      "name": "Smoke water",
+      "nameEn": "Smoke water",
+      "type": "smoke",
+      "side": "CT",
+      "jump": true,
+      "desc": "Center underneath the protruding bricks",
+      "pos": {
+        "x": -368.945,
+        "y": 2360.894,
+        "z": 24.031
+      },
+      "ang": {
+        "pitch": -31.417,
+        "yaw": -71.334
+      },
+      "dest": {
+        "x": 474.384,
+        "y": 134.867,
+        "z": -147.997
+      },
+      "thr": 20.0,
+      "difficulty": "intermediate",
+      "origin": "32fdb010-fd84-465f-ba1b-b1e1a728d2f1",
+      "recipeHash": "9fde23926e2ad9c3f9796bc614e4abaf8116721335c9f2d161b757ec4ac4d208",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v2313cd83",
+      "name": "Smoke window (waterfall)",
+      "nameEn": "Smoke window (waterfall)",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 166.031,
+        "y": 639.964,
+        "z": -28.969
+      },
+      "ang": {
+        "pitch": -4.2,
+        "yaw": -145.155
+      },
+      "dest": {
+        "x": 16.391,
+        "y": 226.03,
+        "z": 7.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "2313cd83-2b3b-4990-81a8-66f3796f5dfa",
+      "recipeHash": "d04de1bfeef36020ae2d77f3c65749e7432db0532ab7be77349cb79523598d33",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v55cf1683",
+      "name": "Smoke/Molo Rugs",
+      "nameEn": "Smoke/Molo Rugs",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 750.033,
+        "y": 1396.302,
+        "z": -87.969
+      },
+      "ang": {
+        "pitch": -23.958,
+        "yaw": -59.205
+      },
+      "dest": {
+        "x": 1386.182,
+        "y": 564.343,
+        "z": 2.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "55cf1683-6e13-42ce-99e3-0a060b20287a",
+      "recipeHash": "7d8eb2ba60579990e78a85af237b2ae293ee153fadd7e9a8e94591837c0542fa",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v431af76a",
+      "name": "Smoke A Main from outside Main",
+      "nameEn": "Smoke A Main from outside Main",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 80 мс отпустите ЛКМ, продолжая движение.",
+      "pos": {
+        "x": 1005.244,
+        "y": 924.54,
+        "z": -188.834
+      },
+      "ang": {
+        "pitch": -22.623,
+        "yaw": -7.339
+      },
+      "dest": {
+        "x": 1613.12,
+        "y": 1413.891,
+        "z": -149.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "431af76a-cf8c-4ff5-bdb1-3516cf34e08b",
+      "input": {
+        "move": "forward",
+        "moveMs": 80,
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 80 ms. Release while continuing to move.",
+      "recipeHash": "27f926b18d0a01b7d6d37dc9d1adf2ee4727c6f6c8680ea729996878302c75d6",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": 1019.87,
+        "y": 922.66,
+        "z": -188.83
+      }
+    },
+    {
+      "id": "ved5a3b5e",
+      "name": "Smoke A Main from T Spawn (Right side)",
+      "nameEn": "Smoke A Main from T Spawn (Right side)",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 743.969,
+        "y": -1243.942,
+        "z": 46.002
+      },
+      "ang": {
+        "pitch": -32.241,
+        "yaw": 70.456
+      },
+      "dest": {
+        "x": 1684.659,
+        "y": 1405.99,
+        "z": -149.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "ed5a3b5e-8b66-405c-b87b-d297f4456db7",
+      "recipeHash": "3df0d235037a0d199a94fbe49d0a1a20e70df2696aaf3d096e5d6d7489aae1ad",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v42649c54",
+      "name": "Smoke B Main Lurk (Left of T Spawn)",
+      "nameEn": "Smoke B Main Lurk (Left of T Spawn)",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -954.016,
+        "y": -1302.079,
+        "z": 65.63
+      },
+      "ang": {
+        "pitch": -10.348,
+        "yaw": 101.206
+      },
+      "dest": {
+        "x": -1386.289,
+        "y": 771.847,
+        "z": 38.031
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "42649c54-da88-4254-9546-1eca82f2dcea",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "d424cdf8a625f27a4584b998189d7065550e1bfffd31502fcaac4768de4592bb",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v2eba213b",
+      "name": "Камера с мида",
+      "nameEn": "Camera smoke from Mid",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "С метки на миде совместите прицел с ориентиром, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": 128.377869,
+        "y": 1513.120728,
+        "z": -32.959869
+      },
+      "ang": {
+        "pitch": 32.5,
+        "yaw": -36.297
+      },
+      "dest": {
+        "x": 486.297,
+        "y": 1250.233,
+        "z": -29.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "2eba213b-6286-4153-9ad5-36b3c668c489",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "a21858ce2632b4ea25efbfccef02a29075a2886fe3260f0980ab7228a08e429c",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vf3f1db0b",
+      "name": "Smoke camera · 2/2",
+      "nameEn": "Smoke camera",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 1259.965,
+        "y": 600.031,
+        "z": -115.969
+      },
+      "ang": {
+        "pitch": -21.219,
+        "yaw": 125.511
+      },
+      "dest": {
+        "x": 575.034,
+        "y": 1275.903,
+        "z": -85.717
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "f3f1db0b-3790-4aa0-9957-979dcd2bf02e",
+      "recipeHash": "8f824f16216249d822b51c5d58a3ff4e1d9292f7cc4161245afee46d13f8ed00",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v82c2472b",
+      "name": "Smoke Camera from Left Mid",
+      "nameEn": "Smoke Camera from Left Mid",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Align with teeth on the right and edge of building in the background",
+      "pos": {
+        "x": -605.043,
+        "y": -630.953,
+        "z": 64.031
+      },
+      "ang": {
+        "pitch": -12.573,
+        "yaw": 61.923
+      },
+      "dest": {
+        "x": 535.706,
+        "y": 1288.397,
+        "z": -53.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "82c2472b-3e5c-4cf1-b105-1174c188aa2c",
+      "recipeHash": "ef0b7b7b646d35ebca6e870ee5ef3e2d001bf9b75e04de02ef52f731f95acfff",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vac792a1c",
+      "name": "Smoke Camera from outside A Main",
+      "nameEn": "Smoke Camera from outside A Main",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Middle click jump throw",
+      "pos": {
+        "x": 1253.956,
+        "y": 802.031,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": 0.473,
+        "yaw": 136.777
+      },
+      "dest": {
+        "x": 578.952,
+        "y": 1327.984,
+        "z": -85.719
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "ac792a1c-e25c-4808-9c32-f428c8217b8f",
+      "manualOnly": true,
+      "recipeHash": "c6c9e35a0f079a4f3e4a27750aec66c9d5d3d0cf2a1eb2ed9b8d930a55948c9f",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "ve0084e22",
+      "name": "Smoke connector · 1/2",
+      "nameEn": "Smoke connector",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -296.976,
+        "y": -1723.966,
+        "z": 2.031
+      },
+      "ang": {
+        "pitch": -17.107,
+        "yaw": 96.659
+      },
+      "dest": {
+        "x": -415.9,
+        "y": 185.529,
+        "z": -117.965
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "e0084e22-f956-4867-8641-b63a5a0f6228",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "9aab5b6e51d5a5420b922b74d4e8b39c2abef07ebe49a1c89065b4ae7e283b43",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vfa3ce01d",
+      "name": "Smoke connector · 2/2",
+      "nameEn": "Smoke connector",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 837.971,
+        "y": -763.969,
+        "z": -11.969
+      },
+      "ang": {
+        "pitch": -13.706,
+        "yaw": 151.888
+      },
+      "dest": {
+        "x": -594.286,
+        "y": 171.241,
+        "z": -93.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "fa3ce01d-662b-4057-9497-641deaf333b9",
+      "recipeHash": "1b2d0396179e55df764eb0e6055a1bc202a064d670f925d8eb8ec34781fbf320",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v36bd50bd",
+      "name": "Smoke Connector from T Spawn (pillar)",
+      "nameEn": "Smoke Connector from T Spawn (pillar)",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Align with the black spot on the pillar",
+      "pos": {
+        "x": -568.044,
+        "y": -1279.031,
+        "z": 2.031
+      },
+      "ang": {
+        "pitch": -30.36,
+        "yaw": 94.672
+      },
+      "dest": {
+        "x": -638.87,
+        "y": 42.031,
+        "z": -93.48
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "36bd50bd-538d-45af-87cc-b57fe6fa8d93",
+      "recipeHash": "a3d2a8cc2d29319ff2c76c7d112b9f78876c23088987358c5310913b84ff33c1",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vd02d3d40",
+      "name": "Smoke Connector from T Spawn (truck)",
+      "nameEn": "Smoke Connector from T Spawn (truck)",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Align with window frame and corner of roof",
+      "pos": {
+        "x": 80.031,
+        "y": -1759.95,
+        "z": 2.031
+      },
+      "ang": {
+        "pitch": -17.897,
+        "yaw": 103.369
+      },
+      "dest": {
+        "x": -492.582,
+        "y": 98.769,
+        "z": -117.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "d02d3d40-3099-43ca-91e9-f84bd66ee266",
+      "recipeHash": "16df70037e4583cdab0f57c8224c453215bdb509f4f505b845616b4ccc96e62c",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v106442b3",
+      "name": "Smoke CT @ B (Left of T Spawn)",
+      "nameEn": "Smoke CT @ B (Left of T Spawn)",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": -938.394,
+        "y": -1363.42,
+        "z": 66.031
+      },
+      "ang": {
+        "pitch": -11.88,
+        "yaw": 99.787
+      },
+      "dest": {
+        "x": -1176.137,
+        "y": 786.866,
+        "z": -1.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "106442b3-8dc6-4898-8b38-edc784c2f181",
+      "recipeHash": "0470b42ba47ae05b3746464933508b80e0e1825f2ff1201bc07d8d164644bd39",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vb52cda92",
+      "name": "Smoke CT @ B from B Main Platform",
+      "nameEn": "Smoke CT @ B from B Main Platform",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -1305.363,
+        "y": -502.548,
+        "z": 96.031
+      },
+      "ang": {
+        "pitch": -35.376,
+        "yaw": 80.686
+      },
+      "dest": {
+        "x": -1237.107,
+        "y": 969.169,
+        "z": 2.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "b52cda92-040f-4bf3-91ce-e6d853b70719",
+      "recipeHash": "587bc79de4d1a92ffa26d92d1a46e7dbd24836e69f1c747cde9b6ea579ec4bd2",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v9dbe978c",
+      "name": "Smoke CT spawn and entry flash",
+      "nameEn": "Smoke CT spawn and entry flash",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -1267.945,
+        "y": -314.032,
+        "z": 5.698
+      },
+      "ang": {
+        "pitch": -25.829,
+        "yaw": 86.534
+      },
+      "dest": {
+        "x": -1202.022,
+        "y": 762.179,
+        "z": -1.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "9dbe978c-a77c-4c21-a02d-2902bf8b19a3",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "aea92e0c1a345b87489ff5f671f3ad72172e03f35c0caf28f0cf5de44f529179",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v0c6571c8",
+      "name": "Smoke heaven",
+      "nameEn": "Smoke heaven",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 1149.969,
+        "y": 610.031,
+        "z": -188.834
+      },
+      "ang": {
+        "pitch": -4.188,
+        "yaw": 93.919
+      },
+      "dest": {
+        "x": 1020.987,
+        "y": 2263.612,
+        "z": -37.965
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "0c6571c8-f70b-47b5-887b-bfb695031f28",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "4c9fa25753b6fd6e9cb7f08c12e219a05d9cb601c375261aaaee10c88a743307",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v17ffc8a4",
+      "name": "Smoke Heaven from outside A Main",
+      "nameEn": "Smoke Heaven from outside A Main",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 744.139,
+        "y": 625.95,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": -0.253,
+        "yaw": 79.05
+      },
+      "dest": {
+        "x": 952.3,
+        "y": 2267.783,
+        "z": -37.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "17ffc8a4-ded8-46ae-98c2-2221f97d0ab7",
+      "recipeHash": "135f20506518dc7e4267c24d1603e1887878b8c2784d63293021941949e557db",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v855a4a36",
+      "name": "Smoke House from Left Mid",
+      "nameEn": "Smoke House from Left Mid",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Middle-Click Jump Throw",
+      "pos": {
+        "x": -605.028,
+        "y": -630.971,
+        "z": 64.031
+      },
+      "ang": {
+        "pitch": -13.827,
+        "yaw": 65.561
+      },
+      "dest": {
+        "x": -29.363,
+        "y": 752.731,
+        "z": 2.267
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "855a4a36-b686-402b-abec-5e91ebb19f83",
+      "manualOnly": true,
+      "recipeHash": "c3d79dde2332a3ec28379d81973a93948981fda337296c3041f6e4b7b8e049dd",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v3e1efbfb",
+      "name": "Smoke House from T Spawn",
+      "nameEn": "Smoke House from T Spawn",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 23.969,
+        "y": -1744.969,
+        "z": 6.031
+      },
+      "ang": {
+        "pitch": -12.848,
+        "yaw": 92.239
+      },
+      "dest": {
+        "x": -76.139,
+        "y": 815.826,
+        "z": 2.267
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "3e1efbfb-40b7-435f-a6a6-fd0a9afa8e21",
+      "recipeHash": "919262a8d4c9c3d7fa7c84b2d12edca13332334ee5b961b4061f40c1e8167082",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v6443f4bd",
+      "name": "Smoke inside conn · 1/2",
+      "nameEn": "Smoke inside conn",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Aim at the bottom right corner of the smudge",
+      "pos": {
+        "x": -347.969,
+        "y": -1315.676,
+        "z": 2.421
+      },
+      "ang": {
+        "pitch": -60.04,
+        "yaw": 100.247
+      },
+      "dest": {
+        "x": -700.701,
+        "y": 179.779,
+        "z": -93.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "6443f4bd-c2d5-468e-b454-5c3df28cb548",
+      "recipeHash": "d8d4b98f20993e62bb06cc05afdd50c4a821d5abe707378569d6c6991666ae0d",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v1a65b49c",
+      "name": "Smoke inside conn · 2/2",
+      "nameEn": "Smoke inside conn",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Align with -1y",
+      "pos": {
+        "x": -416.0,
+        "y": -1696.0,
+        "z": 2.031
+      },
+      "ang": {
+        "pitch": -40.932,
+        "yaw": 97.254
+      },
+      "dest": {
+        "x": -768.775,
+        "y": 74.641,
+        "z": -93.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "1a65b49c-c1cc-4bb1-827f-1c032aa13c20",
+      "recipeHash": "8b36e64f3e89751b27e54c61383eaefc54f85b70eacca8ab97f192e06d278463",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vc858fe03",
+      "name": "Smoke inside conn 2",
+      "nameEn": "Smoke inside conn 2",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Step jump throw",
+      "pos": {
+        "x": -347.966,
+        "y": -1315.618,
+        "z": 2.815
+      },
+      "ang": {
+        "pitch": -65.087,
+        "yaw": 103.289
+      },
+      "dest": {
+        "x": -718.689,
+        "y": 38.969,
+        "z": -83.655
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "c858fe03-d0fb-41a1-aa9d-2b31c4056a12",
+      "manualOnly": true,
+      "step": true,
+      "recipeHash": "e9aca27d3990e8796bc44dde6fe40060657f8b2e4240b2ec979a107d76d94f2c",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vad6bba97",
+      "name": "Smoke inside connector",
+      "nameEn": "Smoke inside connector",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Aim slightly to the right of the corner",
+      "pos": {
+        "x": -1006.667,
+        "y": -1293.288,
+        "z": 64.031
+      },
+      "ang": {
+        "pitch": -60.335,
+        "yaw": 77.332
+      },
+      "dest": {
+        "x": -673.589,
+        "y": 302.679,
+        "z": -93.892
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "ad6bba97-b3a3-45a1-9bc3-676a96a28e5e",
+      "recipeHash": "4652d9cda2d8ce88f4f941bf6328001161b97cfb702479048efb1412f46e1219",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v212021f6",
+      "name": "Smoke middle deep",
+      "nameEn": "Smoke middle deep",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -298.323,
+        "y": -1723.963,
+        "z": 2.031
+      },
+      "ang": {
+        "pitch": -23.236,
+        "yaw": 85.621
+      },
+      "dest": {
+        "x": -93.336,
+        "y": 903.679,
+        "z": 2.267
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "212021f6-df9d-4a52-9de3-93f8387a2ab0",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "2aeff9e517028eb7db4620e463581e1cda58c233187210921c353ae2145b36d1",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v3eaa5b78",
+      "name": "Smoke ninja",
+      "nameEn": "Smoke ninja",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Aim between wall and 1st tooth - middle jump throw",
+      "pos": {
+        "x": -1519.009,
+        "y": -146.967,
+        "z": 32.031
+      },
+      "ang": {
+        "pitch": -54.623,
+        "yaw": 48.435
+      },
+      "dest": {
+        "x": -832.699,
+        "y": 627.006,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "3eaa5b78-1abf-4950-9c45-459edda07430",
+      "manualOnly": true,
+      "recipeHash": "7ecbfaae114397bf3792f126fbb28e0b4cc63e202a3258728af78a26a7f74851",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v869805cc",
+      "name": "Smoke Right B Site / Ninja from B Main",
+      "nameEn": "Smoke Right B Site / Ninja from B Main",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Middle Click Jump Throw",
+      "pos": {
+        "x": -1321.065,
+        "y": -491.941,
+        "z": 96.031
+      },
+      "ang": {
+        "pitch": -13.046,
+        "yaw": 66.264
+      },
+      "dest": {
+        "x": -807.526,
+        "y": 603.057,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "869805cc-17d3-4ca5-9c02-0c0b5d9cd1cb",
+      "manualOnly": true,
+      "recipeHash": "212ed097fdae5c7887541d3c0bfcb6acbdec1a24a4fbc7372b4fe5123c5e593b",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vd3be97f7",
+      "name": "Smoke temple · 1/3",
+      "nameEn": "Smoke temple",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Wedge into corner created by the rugs",
+      "pos": {
+        "x": 1493.968,
+        "y": 92.701,
+        "z": 0.031
+      },
+      "ang": {
+        "pitch": -18.277,
+        "yaw": 130.3
+      },
+      "dest": {
+        "x": 41.596,
+        "y": 1522.732,
+        "z": -29.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "d3be97f7-567a-4cc1-9adb-c11e0fb70d99",
+      "recipeHash": "5f387f4e063e147216bcef4441d6e0138a2f934a8699aab97a863f64520eaca8",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v158dec05",
+      "name": "Temple с плента B",
+      "nameEn": "Temple smoke from B Site",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "С метки на пленте B совместите прицел с ориентиром, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": -904.186401,
+        "y": 426.382599,
+        "z": -17.141098
+      },
+      "ang": {
+        "pitch": 1.27,
+        "yaw": 88.459
+      },
+      "dest": {
+        "x": -887.122,
+        "y": 1060.773,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "158dec05-edd5-4aeb-a6b6-71c9a47ed109",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "fe0ae52f337684a28991c1e3ebb3568602d00994c5e49f5612aacffe5e0cd2c8",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v15e5771c",
+      "name": "Smoke temple · 3/3",
+      "nameEn": "Smoke temple",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "Wedge into corner in front of sign",
+      "pos": {
+        "x": -605.022,
+        "y": -630.977,
+        "z": 64.031
+      },
+      "ang": {
+        "pitch": -38.731,
+        "yaw": 72.028
+      },
+      "dest": {
+        "x": 158.677,
+        "y": 1517.789,
+        "z": -29.969
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "15e5771c-288a-487d-b1bd-726459b3072c",
+      "recipeHash": "406728ee2ef63a4ab8bf79f8ab31f79a5022bacf0ffde99d2a9523969823b21f",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v1196da28",
+      "name": "Smoke temple entrance to B",
+      "nameEn": "Smoke temple entrance to B",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": -1157.193,
+        "y": -425.58,
+        "z": 56.031
+      },
+      "ang": {
+        "pitch": -41.337,
+        "yaw": 80.04
+      },
+      "dest": {
+        "x": -863.376,
+        "y": 1180.372,
+        "z": 37.031
+      },
+      "thr": 90.0,
+      "difficulty": "basic",
+      "origin": "1196da28-79c7-44ee-a4a8-60809f0c996a",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "2b29bd54235c10414e460c09ab5f898c8b270a48e87b1fa83cf85ce4e4e41f64",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vd37a6962",
+      "name": "Smoke Temple from B Main",
+      "nameEn": "Smoke Temple from B Main",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -1106.798,
+        "y": -473.941,
+        "z": 56.031
+      },
+      "ang": {
+        "pitch": -39.776,
+        "yaw": 83.468
+      },
+      "dest": {
+        "x": -903.335,
+        "y": 1190.235,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "d37a6962-9405-4494-9c91-c48141ef4f54",
+      "recipeHash": "c415be46b0e13ffea73530c63e2d35913cfa217d248e302268f5389b3f6aa945",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "va6bc53aa",
+      "name": "Smoke Temple from B Main Platform",
+      "nameEn": "Smoke Temple from B Main Platform",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -1176.593,
+        "y": -531.465,
+        "z": 96.031
+      },
+      "ang": {
+        "pitch": -34.683,
+        "yaw": 81.257
+      },
+      "dest": {
+        "x": -893.46,
+        "y": 1201.595,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "a6bc53aa-08db-4410-ac4d-60a148868a31",
+      "recipeHash": "7bf517f7ae7b064edcc1471f30e9db66d95c9dd986c64a48d721196f3073c115",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v2a8af77e",
+      "name": "Smoke temple from rugs",
+      "nameEn": "Smoke temple from rugs",
+      "type": "smoke",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 1487.968,
+        "y": 479.679,
+        "z": 0.031
+      },
+      "ang": {
+        "pitch": -31.858,
+        "yaw": 169.208
+      },
+      "dest": {
+        "x": -878.505,
+        "y": 930.777,
+        "z": 37.031
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "2a8af77e-f76d-4d0f-b850-5a48be782ace",
+      "recipeHash": "a7a75c1cffb3e79b1db1fa106facd47c6a5e5c3ef15a749f12e988aaaf17e006",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v0404d0b2",
+      "name": "Molo A Pillar from Beach",
+      "nameEn": "Molo A Pillar from Beach",
+      "type": "molotov",
+      "side": "CT",
+      "jump": false,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": 540.42,
+        "y": 2015.564,
+        "z": -38.969
+      },
+      "ang": {
+        "pitch": -17.48,
+        "yaw": -10.195
+      },
+      "dest": {
+        "x": 1793.904,
+        "y": 1791.826,
+        "z": -21.674
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "0404d0b2-8e72-40f1-96e0-2dcc3682e9c4",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "7be2212180c5548d7f04f6f1182031976bcd23b92525b289dbab29e243600ff5",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v146a5048",
+      "name": "Molo/Nade behind cake from Heaven",
+      "nameEn": "Molo/Nade behind cake from Heaven",
+      "type": "molotov",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 750.042,
+        "y": 2049.071,
+        "z": -39.969
+      },
+      "ang": {
+        "pitch": -46.312,
+        "yaw": -57.566
+      },
+      "dest": {
+        "x": 1028.425,
+        "y": 1958.404,
+        "z": -189.969
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "146a5048-3bd5-401c-a398-fd949c968f14",
+      "recipeHash": "d3212d084c01c879052fc53c36445be08d7e7f62b2d93bdcc7bbada54b01a3c3",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "ve4e38835",
+      "name": "Molo A Headshot from water",
+      "nameEn": "Molo A Headshot from water",
+      "type": "molotov",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 1149.969,
+        "y": 610.052,
+        "z": -188.834
+      },
+      "ang": {
+        "pitch": 1.125,
+        "yaw": 115.271
+      },
+      "dest": {
+        "x": 798.994,
+        "y": 1702.517,
+        "z": 12.283
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "e4e38835-6cf2-427b-9859-c9e804a46a16",
+      "recipeHash": "8ac3a541b25e5e695a67ac315202b10cbf6e2cd5eabbe0662def92864c9926b9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v7acda03a",
+      "name": "Molo A Main from outside Main",
+      "nameEn": "Molo A Main from outside Main",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "Зажмите ЛКМ. Начните шаг W, отпустите ЛКМ через 0 мс, затем отпустите W через 96 мс.",
+      "pos": {
+        "x": 1004.61,
+        "y": 923.751,
+        "z": -188.834
+      },
+      "ang": {
+        "pitch": -22.209,
+        "yaw": -10.449
+      },
+      "dest": {
+        "x": 1536.104,
+        "y": 1181.381,
+        "z": -142.901
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "7acda03a-e402-4fc6-ada6-53e6be0eb92b",
+      "manualOnly": true,
+      "recipeHash": "bcd107c216fd18e1b1c2bda6d94d69a1898b535cc25120506acf5b4fdc743e7e",
+      "physicsProtocol": "upright-1",
+      "input": {
+        "button": "primary",
+        "move": "forward",
+        "moveMs": 0,
+        "moveStopAfterMs": 96
+      }
+    },
+    {
+      "id": "v39aeb840",
+      "name": "Molo Camera from Rugs",
+      "nameEn": "Molo Camera from Rugs",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 460 мс отпустите ЛКМ, продолжая движение.",
+      "pos": {
+        "x": 1493.943,
+        "y": 269.249,
+        "z": 20.031
+      },
+      "ang": {
+        "pitch": -8.373,
+        "yaw": 125.438
+      },
+      "dest": {
+        "x": 575.647,
+        "y": 1280.256,
+        "z": -48.559
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "39aeb840-014c-40ab-9bed-ebbb37ad7345",
+      "input": {
+        "move": "forward",
+        "moveMs": 460,
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 460 ms. Release while continuing to move.",
+      "recipeHash": "a1f4ccb31b8585f837540abdf3bea740b334e6d240baf832d00b7c48a1d2995d",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": 1437.12,
+        "y": 349.08,
+        "z": 0.03
+      }
+    },
+    {
+      "id": "v5c6372a7",
+      "name": "Molo deep mid",
+      "nameEn": "Molo deep mid",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 460 мс отпустите ЛКМ, продолжая движение.",
+      "pos": {
+        "x": -784.275,
+        "y": -817.022,
+        "z": 106.031
+      },
+      "ang": {
+        "pitch": -9.827,
+        "yaw": 62.776
+      },
+      "dest": {
+        "x": -78.132,
+        "y": 849.973,
+        "z": 19.789
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "5c6372a7-2478-4ae9-ac8e-5c2e80bc5652",
+      "input": {
+        "move": "forward",
+        "moveMs": 460,
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 460 ms. Release while continuing to move.",
+      "recipeHash": "6d380623b485be710e645c2fd672af065af087745baae071c9e6b318c31587d5",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": -737.68,
+        "y": -726.47,
+        "z": 106.03
+      }
+    },
+    {
+      "id": "vb02c38fa",
+      "name": "Molo double doors · 1/2",
+      "nameEn": "Molo double doors",
+      "type": "molotov",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -252.625,
+        "y": -104.441,
+        "z": 38.031
+      },
+      "ang": {
+        "pitch": 10.934,
+        "yaw": 42.106
+      },
+      "dest": {
+        "x": 171.438,
+        "y": 648.499,
+        "z": -1.117
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "b02c38fa-61f5-4947-8abf-c671df076ada",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "e40ccf85b00adf7b0eb78d40db61dadad79df1c0085b08c17610c557f24234f5",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "va2036f30",
+      "name": "Molo double doors · 2/2",
+      "nameEn": "Molo double doors",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 1451.969,
+        "y": 571.969,
+        "z": 0.031
+      },
+      "ang": {
+        "pitch": -19.91,
+        "yaw": 177.11
+      },
+      "dest": {
+        "x": 253.996,
+        "y": 609.116,
+        "z": 31.989
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "a2036f30-757f-48ae-a635-2ad9776905a0",
+      "recipeHash": "0323b313e60e2e4cae7adfcdaf73bf1112b301647cdc910e485802acbaeb1dd1",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v71d58f34",
+      "name": "Molo inside double doors",
+      "nameEn": "Molo inside double doors",
+      "type": "molotov",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 1495.967,
+        "y": 451.969,
+        "z": 0.031
+      },
+      "ang": {
+        "pitch": 4.896,
+        "yaw": 170.712
+      },
+      "dest": {
+        "x": 153.339,
+        "y": 703.042,
+        "z": 70.422
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "71d58f34-049d-4cc2-b57c-c9b55a694cf8",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "be51f7db2d6d1c745ec9a97fc5a75c358d99885876292a400ccbaedfcb0a49be",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v0057f7ed",
+      "name": "Molo mid",
+      "nameEn": "Molo mid",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -527.846,
+        "y": -340.032,
+        "z": 66.031
+      },
+      "ang": {
+        "pitch": -16.22,
+        "yaw": 63.71
+      },
+      "dest": {
+        "x": -29.869,
+        "y": 718.622,
+        "z": 62.939
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "0057f7ed-fdcf-4c0d-ba8a-b14737b67f84",
+      "recipeHash": "eda11fd9f17ddac17a90f6f67a002927a7b54f9a03d25ff53ae943b883405ca7",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vb3dbb419",
+      "name": "Molo mid double doors",
+      "nameEn": "Molo mid double doors",
+      "type": "molotov",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 460 мс прыгните и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -760.673,
+        "y": -561.756,
+        "z": 81.865
+      },
+      "ang": {
+        "pitch": 11.594,
+        "yaw": 42.492
+      },
+      "dest": {
+        "x": 268.294,
+        "y": 643.731,
+        "z": -31.969
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "b3dbb419-e2b3-410b-883e-dc35f6ae1b70",
+      "input": {
+        "move": "forward",
+        "moveMs": 460,
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 460 ms. Jump and release immediately.",
+      "recipeHash": "f2a6d49d706fc042af3c17caf6032ba783a2d3118582e1bf083fcb048504099d",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": -683.25,
+        "y": -490.83,
+        "z": 110.14
+      }
+    },
+    {
+      "id": "v5dfe6779",
+      "name": "Зажигательная в двойные двери с левого мида",
+      "nameEn": "Mid Doors molotov from Left Mid",
+      "type": "molotov",
+      "side": "T",
+      "jump": false,
+      "desc": "С отмеченной позиции удерживайте ЛКМ. Стоя без движения, отпустите ЛКМ.",
+      "pos": {
+        "x": -185.4747879754125,
+        "y": -35.78478797541251,
+        "z": 1.2352943420410156
+      },
+      "ang": {
+        "pitch": 1,
+        "yaw": 70.666
+      },
+      "dest": {
+        "x": 127.266,
+        "y": 624.803,
+        "z": -14.301
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "5dfe6779-8527-4a22-9dff-6c06134d2554",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire at the marked position. Stand still and release primary fire.",
+      "recipeHash": "f93724e02a9b0cbba7f8a41a6336e9d9754e16f1d0fdc6ca015eca9214f15d6d",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v2aedf139",
+      "name": "Smoke Ninja & Molo connector",
+      "nameEn": "Smoke Ninja & Molo connector",
+      "type": "molotov",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 220 мс прыгните и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -1267.969,
+        "y": -314.583,
+        "z": 5.708
+      },
+      "ang": {
+        "pitch": -43.1,
+        "yaw": 88.79
+      },
+      "dest": {
+        "x": -999.04,
+        "y": 388.433,
+        "z": -3.362
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "2aedf139-b04a-4e5f-9dbe-742957f187a8",
+      "input": {
+        "move": "forward",
+        "moveMs": 220,
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 220 ms. Jump and release immediately.",
+      "recipeHash": "527415b2b7ca9e5ff5aa0e7cbc720eba0ec85e6b7fa31984fa11042ec883eb3c",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": -1266.98,
+        "y": -267.92,
+        "z": 39.44
+      }
+    },
+    {
+      "id": "v36c49f1a",
+      "name": "Connector Pop flash",
+      "nameEn": "Connector Pop flash",
+      "type": "flash",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -959.969,
+        "y": 744.033,
+        "z": -1.969
+      },
+      "ang": {
+        "pitch": -28.628,
+        "yaw": -98.906
+      },
+      "dest": {
+        "x": -805.27,
+        "y": 301.828,
+        "z": -51.789
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "36c49f1a-65be-4b0d-a3bf-cee32b57f413",
+      "recipeHash": "dbeae62340ce1b763a9096784e93b9f198ebc82837ed7dd81ea2569597092034",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vcbdf1086",
+      "name": "Flash A water · 1/2",
+      "nameEn": "Flash A water",
+      "type": "flash",
+      "side": "CT",
+      "jump": false,
+      "desc": "Bottom of arch in window · Left click throw",
+      "pos": {
+        "x": 750.032,
+        "y": 1399.854,
+        "z": -87.969
+      },
+      "ang": {
+        "pitch": -21.692,
+        "yaw": -30.662
+      },
+      "dest": {
+        "x": 972.236,
+        "y": 1039.796,
+        "z": 60.068
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "cbdf1086-e8db-451f-887c-41b5d5a861ef",
+      "recipeHash": "c72e060ae9ac091c82a5eab1924209378fc8f81dca1aa7e9cbfbd3f27f32dba8",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vf9e422fa",
+      "name": "Flash A water · 2/2",
+      "nameEn": "Flash A water",
+      "type": "flash",
+      "side": "CT",
+      "jump": true,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 320 мс прыгните и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 1604.597,
+        "y": 1446.479,
+        "z": -145.969
+      },
+      "ang": {
+        "pitch": -24.87,
+        "yaw": -91.633
+      },
+      "dest": {
+        "x": 1188.977,
+        "y": 867.946,
+        "z": 328.044
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "f9e422fa-3eca-4381-afa6-44bf09fe9f31",
+      "input": {
+        "move": "forward",
+        "moveMs": 320,
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 320 ms. Jump and release immediately.",
+      "recipeHash": "5cd6bb172e6baefcf3c627547b71230996eb90345289a8e3bc45c79484598d43",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": 1604.06,
+        "y": 1376.46,
+        "z": -114.84
+      }
+    },
+    {
+      "id": "v010a3492",
+      "name": "Flash B main",
+      "nameEn": "Flash B main",
+      "type": "flash",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -1277.874,
+        "y": 897.614,
+        "z": 0.031
+      },
+      "ang": {
+        "pitch": -41.889,
+        "yaw": -87.072
+      },
+      "dest": {
+        "x": -1238.632,
+        "y": 136.239,
+        "z": 458.344
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "010a3492-4f9d-45dd-911b-ff16ea7f611b",
+      "recipeHash": "a40f3c37e640bf741867890d42b2f94800e3d6dc8019c37e4d1e9aeaafd6a1d4",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v290345ca",
+      "name": "Флешка в камеру с мида",
+      "nameEn": "Camera flash from Mid",
+      "type": "flash",
+      "side": "CT",
+      "jump": false,
+      "desc": "С отмеченной позиции удерживайте обе кнопки мыши. Стоя без движения, отпустите обе кнопки мыши.",
+      "pos": {
+        "x": 542.314697,
+        "y": 1379.96875,
+        "z": -60.516445
+      },
+      "ang": {
+        "pitch": -38,
+        "yaw": -58.886
+      },
+      "dest": {
+        "x": 772.982,
+        "y": 1343.903,
+        "z": 15.534
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "290345ca-ce39-4eaf-b820-80a700f72c5d",
+      "input": {
+        "button": "both"
+      },
+      "descEn": "Hold both attack buttons at the marked position. Stand still and release both attack buttons.",
+      "recipeHash": "00ddbc422c93df1a918f61d1d319c633b30162109791b80dcf612309e2a63c9c",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v6db9751f",
+      "name": "Flash out B Main",
+      "nameEn": "Flash out B Main",
+      "type": "flash",
+      "side": "CT",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -1106.067,
+        "y": 1288.328,
+        "z": 4.21
+      },
+      "ang": {
+        "pitch": 5.087,
+        "yaw": -113.819
+      },
+      "dest": {
+        "x": -1583.717,
+        "y": 207.177,
+        "z": 195.736
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "6db9751f-db31-43ff-9f4e-e160b2eb5327",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "ce632fb4e60ad4c5afcc9405fd607bb26abae58cc51eb09acc5ec29734e13fc0",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v07add427",
+      "name": "Флешка над B Main с подхода к окну",
+      "nameEn": "Flash over B Main from the Window approach",
+      "type": "flash",
+      "side": "CT",
+      "jump": true,
+      "desc": "С отмеченной позиции удерживайте ЛКМ. Прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -843.594,
+        "y": 766.553,
+        "z": 35.8707275390625
+      },
+      "ang": {
+        "pitch": -11.761,
+        "yaw": -122.974
+      },
+      "dest": {
+        "x": -1330.984,
+        "y": -6.094,
+        "z": 485.329
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "07add427-33c4-43e3-abb4-ab6d8272fa25",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire at the marked position. Jump from standing and immediately release primary fire.",
+      "recipeHash": "ad034a78624f307b4101ff4550b8ba472ef871c87144ebce87da48aaf7c4ca9a",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vfdb89c3f",
+      "name": "Flash Window to B Main",
+      "nameEn": "Flash Window to B Main",
+      "type": "flash",
+      "side": "CT",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -843.834,
+        "y": 946.543,
+        "z": 35.031
+      },
+      "ang": {
+        "pitch": -8.23,
+        "yaw": -143.647
+      },
+      "dest": {
+        "x": -1753.692,
+        "y": 276.887,
+        "z": 497.12
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "fdb89c3f-2719-428a-b5be-649cad5c21ee",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "77ebf0c84ea2647b40bacb404cd029a336c66d62e35f5f53039c66a8dbb22f70",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v6e2f62cd",
+      "name": "Быстрая флешка CT на мид от дверей",
+      "nameEn": "CT Mid pop flash from Mid Doors",
+      "type": "flash",
+      "side": "CT",
+      "jump": false,
+      "desc": "Со своей отметки у двойных дверей удерживайте ЛКМ. Стоя без движения, отпустите ЛКМ.",
+      "pos": {
+        "x": 166.031,
+        "y": 639.964,
+        "z": -28.969
+      },
+      "ang": {
+        "pitch": -14,
+        "yaw": -111.832
+      },
+      "dest": {
+        "x": -23.445,
+        "y": 577.784,
+        "z": 19.869
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "6e2f62cd-a7f3-4eb9-a95c-e48dab682a69",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire at the marked Mid Doors position. Stand still and release primary fire.",
+      "recipeHash": "98e73d3b4082321b5ae8109aef4cdd6bad281308b19f410e84dd5e935f2ce504",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vea64fdc1",
+      "name": "A main flash from rugs",
+      "nameEn": "A main flash from rugs",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 1330.894,
+        "y": -233.946,
+        "z": -23.969
+      },
+      "ang": {
+        "pitch": 2.578,
+        "yaw": 79.004
+      },
+      "dest": {
+        "x": 1543.512,
+        "y": 860.31,
+        "z": 223.506
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "ea64fdc1-6638-4b77-ae05-ae26fb1c6afa",
+      "recipeHash": "9cad82d928e9a531a6445bde59306af32d1bbe9d904070cc85d65671e7b2f077",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v9b64d652",
+      "name": "A self-flash",
+      "nameEn": "A self-flash",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "Right click jump throw",
+      "pos": {
+        "x": 1251.969,
+        "y": 934.967,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": 8.958,
+        "yaw": -25.749
+      },
+      "dest": {
+        "x": 1565.534,
+        "y": 783.505,
+        "z": -55.758
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "9b64d652-de60-4067-817f-10926e60b23d",
+      "manualOnly": true,
+      "recipeHash": "a9671dcd8031fdda376010b69bf7dbe84e6c5f3887e0d182ea197d50803f9f32",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v9b102fe8",
+      "name": "A site pop flash",
+      "nameEn": "A site pop flash",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 732.032,
+        "y": 615.969,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": -29.137,
+        "yaw": 54.08
+      },
+      "dest": {
+        "x": 1265.91,
+        "y": 1352.935,
+        "z": 139.939
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "9b102fe8-b70a-418a-ba35-21f6c8c8b8b0",
+      "recipeHash": "bddaeb1dd0b6d6ed31c37fdebd72bfa8ba91fc65c2e7c992fcb70915c8ed471e",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v1ad52023",
+      "name": "B pop flash",
+      "nameEn": "B pop flash",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": -874.967,
+        "y": -803.628,
+        "z": 64.031
+      },
+      "ang": {
+        "pitch": -7.293,
+        "yaw": 111.189
+      },
+      "dest": {
+        "x": -1289.464,
+        "y": 260.651,
+        "z": 492.493
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "1ad52023-8f9a-4a0f-a618-3592c64a50cc",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "a56749c47224085aa61f7d111f6925853abf3356b0223c8b3b4bddfb897d20fd",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v861a01c1",
+      "name": "Connector Flash",
+      "nameEn": "Connector Flash",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -526.638,
+        "y": -340.033,
+        "z": 66.031
+      },
+      "ang": {
+        "pitch": -3.342,
+        "yaw": 71.004
+      },
+      "dest": {
+        "x": -244.914,
+        "y": 123.627,
+        "z": 11.112
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "861a01c1-47f8-4e36-a80b-efd8162e29e5",
+      "recipeHash": "83bcb5dcc01506723dfd931d9fe68d23b41aafe8e054b3279ca7610c011534c9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v1094ec72",
+      "name": "Entry flash A",
+      "nameEn": "Entry flash A",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ и отпустите её стоя, без движения.",
+      "pos": {
+        "x": 1149.969,
+        "y": 610.032,
+        "z": -188.834
+      },
+      "ang": {
+        "pitch": -34.199,
+        "yaw": 91.664
+      },
+      "dest": {
+        "x": 1125.134,
+        "y": 1465.211,
+        "z": 172.444
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "1094ec72-ff17-45cb-b688-09210a54ae39",
+      "input": {
+        "button": "primary"
+      },
+      "descEn": "Align with the marker. Stand still and release primary fire at full strength.",
+      "recipeHash": "cab6092279c21e9f07733a62737e30d2a606919d08743358a25d5fb145fde1d9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v967c1297",
+      "name": "Flash A entry",
+      "nameEn": "Flash A entry",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции совместите прицел с меткой, удерживайте ЛКМ, прыгните с места и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 736.034,
+        "y": 460.01,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": -0.143,
+        "yaw": 60.682
+      },
+      "dest": {
+        "x": 1277.546,
+        "y": 1424.28,
+        "z": 153.458
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "967c1297-9d3f-481b-acb5-4e9ed9a49988",
+      "input": {
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Align with the marker. Hold primary fire, jump from standing and release immediately.",
+      "recipeHash": "57eac438bb05d477d95595542a64d8b23badf5f4c05cc3de52d45e7e3f5a8d63",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v735b2635",
+      "name": "Flash A site",
+      "nameEn": "Flash A site",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 460 мс отпустите ЛКМ, продолжая движение.",
+      "pos": {
+        "x": 1550.652,
+        "y": 944.969,
+        "z": -145.968
+      },
+      "ang": {
+        "pitch": -13.436,
+        "yaw": 73.151
+      },
+      "dest": {
+        "x": 1597.376,
+        "y": 1978.18,
+        "z": -72.378
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "735b2635-08b9-45ae-b6be-0cbe01742ab3",
+      "input": {
+        "move": "forward",
+        "moveMs": 460,
+        "button": "primary"
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 460 ms. Release while continuing to move.",
+      "recipeHash": "8c250dd5320eac403de2eb99e8c73747e2f0157ea852f6b1bec3cfce92a5f9ba",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": 1579.06,
+        "y": 1038.78,
+        "z": -145.97
+      }
+    },
+    {
+      "id": "v1f027bc5",
+      "name": "Flash A Site from outside Main",
+      "nameEn": "Flash A Site from outside Main",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "",
+      "pos": {
+        "x": 732.043,
+        "y": 520.031,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": 0.154,
+        "yaw": 59.029
+      },
+      "dest": {
+        "x": 1301.666,
+        "y": 1469.148,
+        "z": 147.713
+      },
+      "thr": 80.0,
+      "difficulty": "intermediate",
+      "origin": "1f027bc5-5107-423b-bbb5-fbe7e2f16ebe",
+      "recipeHash": "b23e36dc4eebc5840f36f76df754a29f8ae92f1c38ad60617e8c9cf775d170be",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v0fb6e410",
+      "name": "Flash Double Doors from Left Mid",
+      "nameEn": "Flash Double Doors from Left Mid",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": -367.308,
+        "y": -424.92,
+        "z": 0.267
+      },
+      "ang": {
+        "pitch": -18.557,
+        "yaw": 66.543
+      },
+      "dest": {
+        "x": -42.03,
+        "y": 433.278,
+        "z": 155.857
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "0fb6e410-5fc5-427d-b09d-60f3282ac9bf",
+      "recipeHash": "c9e13ece2ef63a5b7001023d53d11a1f8eb2ce73fc4e6393eb8c0de18552d7f9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v07f2e0c5",
+      "name": "Mid flash",
+      "nameEn": "Mid flash",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "Aim at corner of wall and small overhang",
+      "pos": {
+        "x": -735.6,
+        "y": -500.645,
+        "z": 94.224
+      },
+      "ang": {
+        "pitch": -19.827,
+        "yaw": 55.245
+      },
+      "dest": {
+        "x": -168.268,
+        "y": 315.899,
+        "z": 237.731
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "07f2e0c5-d9ab-4957-8e81-5ecd42355a7f",
+      "recipeHash": "398ca17e403ec38a7542b9f838645db2babe6fc5b8bfb822f883e3ab4397247a",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v599003a3",
+      "name": "Mid pop flash T",
+      "nameEn": "Mid pop flash T",
+      "type": "flash",
+      "side": "T",
+      "jump": true,
+      "desc": "Right click jump throw",
+      "pos": {
+        "x": -16.533,
+        "y": 440.033,
+        "z": 16.031
+      },
+      "ang": {
+        "pitch": 10.595,
+        "yaw": 46.442
+      },
+      "dest": {
+        "x": 223.309,
+        "y": 692.268,
+        "z": 101.35
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "599003a3-821c-42ff-b5f2-415228340524",
+      "manualOnly": true,
+      "recipeHash": "5a4d6f25d54f1a680ca97f9c98a41e6d901f1608309700b398c840171c78c0f9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v1e1ff7cb",
+      "name": "Pop flash A main",
+      "nameEn": "Pop flash A main",
+      "type": "flash",
+      "side": "T",
+      "jump": false,
+      "desc": "Crouch",
+      "pos": {
+        "x": 736.034,
+        "y": 460.01,
+        "z": -151.969
+      },
+      "ang": {
+        "pitch": -8.041,
+        "yaw": 33.528
+      },
+      "dest": {
+        "x": 1572.735,
+        "y": 1012.098,
+        "z": -128.49
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "1e1ff7cb-13a5-45c3-991a-ddef91360289",
+      "manualOnly": true,
+      "recipeHash": "e191626a28c5e0819d5edb5d8c00b548135c88e7f4a1fdf1f140a47e940b24c5",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v7ead3326",
+      "name": "Nade Siren",
+      "nameEn": "Nade Siren",
+      "type": "he",
+      "side": "CT",
+      "jump": false,
+      "desc": "",
+      "pos": {
+        "x": 870.24,
+        "y": 1313.721,
+        "z": -87.969
+      },
+      "ang": {
+        "pitch": -51.448,
+        "yaw": -87.15
+      },
+      "dest": {
+        "x": 891.278,
+        "y": 891.195,
+        "z": -39.167
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "7ead3326-2d33-4862-8597-85e20abd0970",
+      "recipeHash": "9c40fbad36b4855aac51606c358624134675dee1bf5c018e064dcf7896c4eb33",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "v90672e0a",
+      "name": "Nade Double doors",
+      "nameEn": "Nade Double doors",
+      "type": "he",
+      "side": "T",
+      "jump": true,
+      "desc": "С исходной позиции удерживайте ЛКМ, начните движение вперёд. Через 460 мс прыгните и сразу отпустите ЛКМ.",
+      "pos": {
+        "x": 1004.627,
+        "y": -421.167,
+        "z": -31.969
+      },
+      "ang": {
+        "pitch": 4.252,
+        "yaw": 122.471
+      },
+      "dest": {
+        "x": 198.225,
+        "y": 497.992,
+        "z": 76.469
+      },
+      "thr": 80.0,
+      "difficulty": "advanced",
+      "origin": "90672e0a-cfcf-43aa-998d-db64f22a1895",
+      "input": {
+        "move": "forward",
+        "moveMs": 460,
+        "button": "primary",
+        "jumpLeadMs": 24
+      },
+      "descEn": "Hold primary fire and move forward from the original position for 460 ms. Jump and release immediately.",
+      "recipeHash": "02ce9741c792b9287024b99c57ee604da5c681164bda9903950e503ffa7d7e18",
+      "physicsProtocol": "upright-1",
+      "releasePoint": {
+        "x": 948.25,
+        "y": -332.58,
+        "z": -0.86
+      }
+    },
+    {
+      "id": "vs228479553",
+      "name": "A-мейн · A через мейн, точка 4",
+      "nameEn": "A main · a main #4",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С позиции «A через мейн, точка 4» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the a main #4 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": 1493.97,
+        "y": -22.97,
+        "z": 0.03
+      },
+      "ang": {
+        "pitch": -60,
+        "yaw": 79.971
+      },
+      "dest": {
+        "x": 1731.193,
+        "y": 1318.412,
+        "z": -147.205
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "bb2877bbc86a86086cde9d13d0ec066ee284576017917dd03d8e4cb81bb2c9bb",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vsdd6578525",
+      "name": "Хевен · Мид → A, точка 12",
+      "nameEn": "Heaven · mid to a #12",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С позиции «Мид → A, точка 12» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the mid to a #12 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": 988.39,
+        "y": 1252.44,
+        "z": -87.97
+      },
+      "ang": {
+        "pitch": -16,
+        "yaw": 86.054
+      },
+      "dest": {
+        "x": 1020.987,
+        "y": 2263.612,
+        "z": -37.965
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "f961d9ffcd32fd62ee258a101326952b275d2d5fc88f2b6c532548cbdccd9bed",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vs934c604b8",
+      "name": "Коннектор B · Мид → B, точка 25",
+      "nameEn": "B connector · mid to b #25",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С позиции «Мид → B, точка 25» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the mid to b #25 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": -1209.44,
+        "y": 696.4,
+        "z": 0.03
+      },
+      "ang": {
+        "pitch": -78,
+        "yaw": -48.142
+      },
+      "dest": {
+        "x": -854.936,
+        "y": 300.718,
+        "z": -53.969
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "850248513fe32e06e119801cd6f871d7b1d31a59d622df534e8a1f6d0bf1a5f9",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vs257b50868",
+      "name": "B-мейн · Мид → B, точка 32",
+      "nameEn": "B main · mid to b #32",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С позиции «Мид → B, точка 32» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the mid to b #32 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": -578.91,
+        "y": 947.23,
+        "z": 37.04
+      },
+      "ang": {
+        "pitch": -63.9,
+        "yaw": -151.166
+      },
+      "dest": {
+        "x": -1600.979,
+        "y": 384.545,
+        "z": 2.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "b4bb9906e85906c2bda9ee5c4d90c7a7d28fd5f589e426efb89a7de7e8e9c7ce",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vsf5a299870",
+      "name": "Глубокий мид · Мид → A, точка 8",
+      "nameEn": "Deep mid · mid to a #8",
+      "type": "smoke",
+      "side": "CT",
+      "jump": false,
+      "desc": "С позиции «Мид → A, точка 8» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the mid to a #8 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": 335.97,
+        "y": 726.03,
+        "z": -30.84
+      },
+      "ang": {
+        "pitch": 3.9,
+        "yaw": 153.32
+      },
+      "dest": {
+        "x": -93.336,
+        "y": 903.679,
+        "z": 2.267
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "38646fe311fbbb8190487b827359519995e76dadcb54632fc5b92f205b047737",
+      "physicsProtocol": "upright-1"
+    },
+    {
+      "id": "vsacd0384e5",
+      "name": "Окно у водопада · CT · пуш B Main, точка 7",
+      "nameEn": "Waterfall window · aggressive b #7",
+      "type": "smoke",
+      "side": "T",
+      "jump": false,
+      "desc": "С позиции «CT · пуш B Main, точка 7» встань у метки. Совмести прицел с подсказкой и брось дым полной ЛКМ с места.",
+      "descEn": "Stand at the aggressive b #7 marker, align the guide and release a full left-click throw without moving.",
+      "pos": {
+        "x": -789.4,
+        "y": -604.55,
+        "z": 72.84
+      },
+      "ang": {
+        "pitch": -68.1,
+        "yaw": 46.518
+      },
+      "dest": {
+        "x": 16.391,
+        "y": 226.03,
+        "z": 7.031
+      },
+      "thr": 80.0,
+      "difficulty": "basic",
+      "origin": "VSEM native route practice",
+      "recipeHash": "43ba6dd59a3f02f6fd0d0abf0e74335f8a986ba3156a568a74f78c3c41216775",
+      "physicsProtocol": "upright-1"
+    }
+  ],
+  "routes": [
+    {
+      "id": "a_main",
+      "name": "A через мейн",
+      "side": "T",
+      "bots": 6,
+      "ratio": 0.8,
+      "start": [
+        629.31897,
+        -723.825867,
+        2.03125,
+        10.230036,
+        38.569324
+      ],
+      "targets": [
+        [
+          763.936,
+          741.982,
+          -150.9,
+          -7.040009,
+          -84.402885
+        ],
+        [
+          712.841125,
+          19.029055,
+          -152.96875,
+          -12.715968,
+          -67.96106
+        ],
+        [
+          743.028564,
+          -255.96875,
+          -93.836861,
+          -13.793947,
+          -42.199112
+        ],
+        [
+          1493.968628,
+          -22.96875,
+          -0.96875,
+          3.718129,
+          -127.479256
+        ],
+        [
+          1487.96875,
+          571.968689,
+          41.03125,
+          3.806116,
+          -101.343048
+        ],
+        [
+          1315.919434,
+          157.169144,
+          -0.8878940000000028,
+          1.958103,
+          -87.972885
+        ],
+        [
+          165.59375,
+          32.186981,
+          -152.96875,
+          -6.797909,
+          24.629934
+        ],
+        [
+          476.258514,
+          137.086166,
+          -149.96875,
+          -8.117877,
+          26.895521
+        ],
+        [
+          517.667114,
+          56.331081,
+          -152.96875,
+          -8.953882,
+          33.03355
+        ],
+        [
+          1194.031616,
+          934.685059,
+          -152.96875,
+          -16.169865,
+          -80.06813
+        ],
+        [
+          1114.944702,
+          136.028656,
+          -149.96875,
+          -0.703837,
+          79.423744
+        ],
+        [
+          1521.901489,
+          976.04248,
+          -146.96875,
+          1.122161,
+          -148.928452
+        ],
+        [
+          1557.944702,
+          800.031433,
+          -152.96875,
+          0.022161,
+          173.450653
+        ],
+        [
+          1803.970093,
+          1220.077759,
+          -107.96875,
+          4.290171,
+          -139.644928
+        ],
+        [
+          1789.936,
+          1269.282,
+          -144.869,
+          -0.505827,
+          -135.443008
+        ],
+        [
+          1461.380127,
+          1162.971313,
+          -146.96875,
+          0.946174,
+          -89.009056
+        ],
+        [
+          1690.195923,
+          1830.803345,
+          -80.882385,
+          4.224186,
+          -99.349358
+        ],
+        [
+          1527.979858,
+          2253.514648,
+          -152.96875,
+          -0.795234,
+          -84.947418
+        ],
+        [
+          1203.27356,
+          2010.836304,
+          -192.96875,
+          -2.925583,
+          -54.329689
+        ],
+        [
+          1009.474243,
+          2247.097656,
+          -40.96875,
+          5.324424,
+          -53.171211
+        ],
+        [
+          918.531006,
+          2167.328613,
+          -40.96875,
+          5.500435,
+          -46.769203
+        ],
+        [
+          1052.714966,
+          2064.095459,
+          -152.96875,
+          1.364013,
+          -48.22023
+        ],
+        [
+          1051.028076,
+          1918.604858,
+          -192.96875,
+          -3.563573,
+          -38.145367
+        ],
+        [
+          650.462097,
+          1320.485352,
+          -88.96875,
+          -0.928754,
+          28.990953
+        ],
+        [
+          992.938965,
+          1256.983521,
+          -88.96875,
+          5.297246,
+          46.643066
+        ],
+        [
+          1220.875488,
+          1432.03125,
+          -148.172302,
+          0.457243,
+          58.083221
+        ]
+      ],
+      "guide": [
+        [
+          845.143311,
+          -525.466492,
+          -22.96875
+        ],
+        [
+          985.909912,
+          -389.121704,
+          -22.96875
+        ],
+        [
+          1394.512939,
+          -363.792114,
+          -22.96875
+        ],
+        [
+          1394.563232,
+          -102.162354,
+          -19.070663000000003
+        ],
+        [
+          1396.295044,
+          -52.448547,
+          9.031257999999994
+        ],
+        [
+          1397.981445,
+          493.559296,
+          9.03125
+        ],
+        [
+          1274.229492,
+          527.71759,
+          11.03125
+        ],
+        [
+          1259.968384,
+          530.549316,
+          -26.96875
+        ],
+        [
+          1258.428833,
+          559.7771,
+          -66.96875
+        ],
+        [
+          1256.582153,
+          592.337891,
+          -66.96875
+        ],
+        [
+          1254.147949,
+          606.067322,
+          -106.96875
+        ],
+        [
+          1214.033325,
+          687.122986,
+          -142.173538
+        ],
+        [
+          1203.997314,
+          747.986755,
+          -142.19259599999998
+        ],
+        [
+          1224.012695,
+          857.546448,
+          -142.96875
+        ],
+        [
+          1500.554688,
+          874.367126,
+          -142.96875
+        ],
+        [
+          1667.203247,
+          986.078613,
+          -142.96875
+        ],
+        [
+          1679.496582,
+          1510.866577,
+          -142.96875
+        ],
+        [
+          1419.833862,
+          1727.110718,
+          -142.96875
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/a_main.txt",
+      "stanceAdjustments": [
+        {
+          "sourceIndex": 1,
+          "original": [
+            744.03125,
+            740.03125,
+            -152.96875,
+            -7.040009,
+            -84.402885,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 1
+        },
+        {
+          "sourceIndex": 15,
+          "original": [
+            1803.968628,
+            1255.03125,
+            -146.96875,
+            -0.505827,
+            -135.443008,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 15
+        },
+        {
+          "sourceIndex": 24,
+          "original": [
+            764.908936,
+            1661.688477,
+            -68.503456,
+            3.691274,
+            -1.854728,
+            1
+          ],
+          "status": "crouch-reserved"
+        }
+      ]
+    },
+    {
+      "id": "b_main",
+      "name": "B через мейн",
+      "side": "T",
+      "bots": 8,
+      "ratio": 0.75,
+      "start": [
+        -361.479248,
+        -1548.61084,
+        2.03125,
+        1.825867,
+        147.881363
+      ],
+      "targets": [
+        [
+          -1048.037964,
+          -494.476929,
+          1.8980260000000015,
+          -4.575871,
+          -87.97699
+        ],
+        [
+          -1016.033325,
+          27.412306,
+          0.5619429999999994,
+          -2.419896,
+          -89.451118
+        ],
+        [
+          -138.09259,
+          18.783239,
+          -0.7961810000000042,
+          -2.133905,
+          -130.495102
+        ],
+        [
+          -606.010559,
+          -584.054688,
+          63.03125,
+          -0.219906,
+          -130.715088
+        ],
+        [
+          -1181.448608,
+          -485.403931,
+          99.64622499999999,
+          3.520098,
+          -65.009102
+        ],
+        [
+          -1801.355469,
+          438.600555,
+          57.03125,
+          -0.219863,
+          -58.219284
+        ],
+        [
+          -1449.607056,
+          -366.345337,
+          99.758072,
+          2.090097,
+          -45.209259
+        ],
+        [
+          86.637184,
+          -244.031494,
+          -0.32055699999999376,
+          -3.739859,
+          -158.099197
+        ],
+        [
+          -1971.861572,
+          267.906006,
+          57.03125,
+          -1.319824,
+          -40.045647
+        ],
+        [
+          -1266.493164,
+          -316.291504,
+          2.929901000000001,
+          -5.037868,
+          -43.236305
+        ],
+        [
+          -1851.968506,
+          -146.980103,
+          31.03125,
+          0.616173,
+          -1.479643
+        ],
+        [
+          -1529.077271,
+          747.025391,
+          37.03125,
+          2.508171,
+          -95.947578
+        ],
+        [
+          -1236.943726,
+          906.096375,
+          -0.96875,
+          -0.72583,
+          -119.919464
+        ],
+        [
+          -961.356689,
+          1066.294189,
+          34.03125,
+          0.286172,
+          -127.647621
+        ],
+        [
+          -827.894287,
+          1169.993774,
+          35.03125,
+          1.034172,
+          -129.745285
+        ],
+        [
+          -1114.865479,
+          811.173584,
+          -4.96875,
+          -0.483827,
+          -129.870209
+        ],
+        [
+          -892.943665,
+          659.272156,
+          -4.599159,
+          -1.011831,
+          -154.62027
+        ],
+        [
+          -694.785583,
+          689.963928,
+          37.03125,
+          1.672179,
+          -159.35083
+        ],
+        [
+          -653.512756,
+          566.257996,
+          37.03125,
+          1.408179,
+          -167.513
+        ],
+        [
+          -1080.454834,
+          403.300873,
+          -23.393065999999997,
+          -3.079815,
+          -175.542801
+        ],
+        [
+          -1599.968506,
+          658.400024,
+          37.03125,
+          6.1603,
+          -73.184944
+        ],
+        [
+          -1082.022949,
+          306.837341,
+          -23.96875,
+          -3.321709,
+          164.612518
+        ],
+        [
+          -1298.114502,
+          262.158356,
+          -6.390270000000001,
+          -0.593702,
+          137.662689
+        ],
+        [
+          -497.648682,
+          127.453453,
+          -120.96875,
+          -8.60172,
+          148.969269
+        ],
+        [
+          -596.03125,
+          419.968781,
+          -71.742668,
+          -4.971682,
+          -169.217773
+        ],
+        [
+          -1076.660889,
+          1486.973145,
+          -31.96875,
+          -2.155705,
+          -105.964729
+        ],
+        [
+          -1134.953247,
+          1798.507568,
+          47.03125,
+          1.452296,
+          -97.216751
+        ],
+        [
+          -1277.964844,
+          1646.199951,
+          47.03125,
+          2.046,
+          -87.075897
+        ],
+        [
+          -581.441895,
+          947.277161,
+          38.117844000000005,
+          2.134299,
+          -140.0728
+        ],
+        [
+          -1332.967407,
+          991.252136,
+          -0.932738999999998,
+          1.034275,
+          -66.513023
+        ],
+        [
+          -1013.968201,
+          1146.201782,
+          34.03125,
+          -0.373934,
+          -81.486084
+        ],
+        [
+          -704.96875,
+          496.90274,
+          37.926734999999994,
+          0.660274,
+          107.54248
+        ],
+        [
+          -789.931152,
+          52.031494,
+          -94.958229,
+          -5.807882,
+          91.125908
+        ]
+      ],
+      "guide": [
+        [
+          -885.053162,
+          -1254.885132,
+          44.079605
+        ],
+        [
+          -938.764648,
+          -1232.651123,
+          74.42871099999999
+        ],
+        [
+          -1087.17334,
+          -1018.218018,
+          73.03125
+        ],
+        [
+          -920.852112,
+          -583.986816,
+          73.03125
+        ],
+        [
+          -981.683472,
+          -505.564514,
+          13.6875
+        ],
+        [
+          -1178.973877,
+          -102.010864,
+          8.240105
+        ],
+        [
+          -1434.742065,
+          9.625536,
+          9.508101999999994
+        ],
+        [
+          -1659.819702,
+          254.729126,
+          9.782927999999998
+        ],
+        [
+          -1438.702271,
+          485.149292,
+          9.03125
+        ],
+        [
+          -1221.634399,
+          521.94751,
+          9.03125
+        ],
+        [
+          -1215.754395,
+          850.006165,
+          9.03125
+        ],
+        [
+          -1001.219421,
+          856.807922,
+          12.206665000000001
+        ],
+        [
+          -871.032043,
+          732.836548,
+          12.571410999999998
+        ],
+        [
+          -880.089539,
+          460.513977,
+          9.455521000000005
+        ],
+        [
+          -876.41156,
+          375.224121,
+          -41.447365
+        ],
+        [
+          -872.554688,
+          340.81012,
+          -46.96875
+        ],
+        [
+          -752.56012,
+          341.824677,
+          -46.96875
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/b_main.txt"
+    },
+    {
+      "id": "mid_to_a",
+      "name": "Мид → A",
+      "side": "T",
+      "bots": 8,
+      "ratio": 0.75,
+      "start": [
+        281.391052,
+        -586.709534,
+        2.03125,
+        2.838001,
+        129.960892
+      ],
+      "targets": [
+        [
+          -151.792114,
+          724.982239,
+          -0.7334589999999963,
+          0.153903,
+          -81.561577
+        ],
+        [
+          -17.75592,
+          754.379028,
+          -0.7334589999999963,
+          0.043904,
+          -90.889313
+        ],
+        [
+          -16.091675,
+          452.580383,
+          -0.7334589999999963,
+          -0.726088,
+          -91.931946
+        ],
+        [
+          269.408,
+          679.719,
+          -29.537,
+          -3.542,
+          -143.784561
+        ],
+        [
+          365.967255,
+          433.468597,
+          -25.974379999999996,
+          -3.432,
+          -179.270935
+        ],
+        [
+          391.968384,
+          1477.01416,
+          -6.621699999999997,
+          -0.615998,
+          -118.669205
+        ],
+        [
+          542.314697,
+          1379.96875,
+          -60.516445,
+          -3.872021,
+          -131.180023
+        ],
+        [
+          335.96875,
+          726.031311,
+          -32.686047,
+          -3.234031,
+          173.541763
+        ],
+        [
+          128.377869,
+          1513.120728,
+          -32.959869,
+          -0.593993,
+          -91.760017
+        ],
+        [
+          94.028175,
+          1092.912231,
+          -32.96875,
+          0.681975,
+          -71.126457
+        ],
+        [
+          1093.78186,
+          1494.808594,
+          -144.235138,
+          -7.546029,
+          -160.636093
+        ],
+        [
+          988.393066,
+          1252.437378,
+          -88.96875,
+          -4.840028,
+          177.957458
+        ],
+        [
+          -137.105103,
+          1669.597778,
+          26.03125,
+          7.809942,
+          -32.287983
+        ],
+        [
+          1397.993042,
+          1640.738037,
+          -152.96875,
+          -6.402011,
+          -156.50943
+        ],
+        [
+          1678.599365,
+          1850.472656,
+          -84.474884,
+          -2.156011,
+          -152.475174
+        ],
+        [
+          1597.96875,
+          2092.976807,
+          -102.46875,
+          -2.001989,
+          -139.495316
+        ],
+        [
+          1531.853882,
+          2253.831543,
+          -152.967041,
+          -4.311988,
+          -131.165573
+        ],
+        [
+          889.846924,
+          2154.371094,
+          -40.96875,
+          2.970102,
+          -100.747887
+        ],
+        [
+          735.168701,
+          1912.908447,
+          -40.96875,
+          3.982105,
+          -89.879555
+        ],
+        [
+          1051.24585,
+          2306.178467,
+          -40.96875,
+          2.011943,
+          -101.671516
+        ],
+        [
+          1288.246094,
+          1932.241089,
+          -192.96875,
+          -8.812013,
+          -162.345703
+        ],
+        [
+          1269.03125,
+          2255.507324,
+          -152.3535,
+          -3.114088,
+          -100.988693
+        ],
+        [
+          1726.888428,
+          1736.727295,
+          -117.81089,
+          -2.36615,
+          -169.320053
+        ],
+        [
+          1197.725708,
+          2032.569946,
+          -192.96875,
+          -9.494145,
+          -129.940094
+        ],
+        [
+          400.084,
+          2113.917,
+          -118.9,
+          -10.13213,
+          -36.791019
+        ],
+        [
+          337.663,
+          2007.537,
+          -118.9,
+          -11.386139,
+          -13.62511
+        ],
+        [
+          435.03125,
+          1792.979126,
+          -39.96875,
+          -1.200119,
+          19.154919
+        ],
+        [
+          623.968384,
+          1796.377808,
+          -39.96875,
+          -0.540119,
+          49.93298
+        ],
+        [
+          1674.563354,
+          1350.911377,
+          -152.96875,
+          -4.874034,
+          131.940323
+        ],
+        [
+          931.973,
+          1735.269,
+          -150.9,
+          -13.630032,
+          75.108902
+        ],
+        [
+          1780.539,
+          1116.968,
+          -144.869,
+          -3.246047,
+          123.197891
+        ],
+        [
+          1560.092896,
+          1155.750366,
+          -146.96875,
+          -0.210046,
+          79.109589
+        ],
+        [
+          1429.031372,
+          1162.615601,
+          -145.919418,
+          0.845957,
+          4.22169
+        ]
+      ],
+      "guide": [
+        [
+          103.782639,
+          -392.828003,
+          9.266541000000004
+        ],
+        [
+          -105.881409,
+          -217.46521,
+          9.119552999999996
+        ],
+        [
+          -88.91626,
+          725.691162,
+          9.266541000000004
+        ],
+        [
+          62.575764,
+          819.347351,
+          11.03125
+        ],
+        [
+          116.701408,
+          840.026978,
+          -19.806934
+        ],
+        [
+          236.756836,
+          931.863586,
+          -22.96875
+        ],
+        [
+          257.235199,
+          1284.195679,
+          -22.845256999999997
+        ],
+        [
+          493.202423,
+          1295.928711,
+          -22.96875
+        ],
+        [
+          585.382629,
+          1310.107056,
+          -76.211594
+        ],
+        [
+          819.188293,
+          1329.264526,
+          -78.96875
+        ],
+        [
+          799.705566,
+          1623.487305,
+          -77.40186299999999
+        ],
+        [
+          795.296021,
+          1713.264771,
+          -30.96875
+        ],
+        [
+          842.13031,
+          2082.253906,
+          -30.96875
+        ],
+        [
+          976.749023,
+          2202.697998,
+          -30.96875
+        ],
+        [
+          1029.626709,
+          2137.35791,
+          -30.097755
+        ],
+        [
+          1056.303833,
+          2111.625244,
+          -86.96875
+        ],
+        [
+          1229.766235,
+          2133.965088,
+          -142.96875
+        ],
+        [
+          1238.396973,
+          2095.967285,
+          -182.96875
+        ],
+        [
+          1327.407959,
+          1982.085815,
+          -180.775604
+        ],
+        [
+          1391.728882,
+          1909.311523,
+          -142.96875
+        ],
+        [
+          1440.424683,
+          1745.074585,
+          -142.96875
+        ],
+        [
+          1660.625977,
+          1498.372192,
+          -142.96875
+        ],
+        [
+          1663.68396,
+          1076.180298,
+          -142.96875
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/mid_to_a.txt",
+      "stanceAdjustments": [
+        {
+          "sourceIndex": 21,
+          "original": [
+            1066.042847,
+            1551.998657,
+            -151.64949000000001,
+            -12.420085,
+            -128.026627,
+            1
+          ],
+          "status": "crouch-reserved"
+        },
+        {
+          "sourceIndex": 26,
+          "original": [
+            412.061646,
+            2129.933838,
+            -120.96875,
+            -10.13213,
+            -36.791019,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 25
+        },
+        {
+          "sourceIndex": 27,
+          "original": [
+            332.952087,
+            1988.100098,
+            -120.96875,
+            -11.386139,
+            -13.62511,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 26
+        },
+        {
+          "sourceIndex": 31,
+          "original": [
+            900.830566,
+            1717.209839,
+            -152.96875,
+            -13.630032,
+            75.108902,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 30
+        },
+        {
+          "sourceIndex": 32,
+          "original": [
+            1803.96875,
+            1132.298828,
+            -146.96875,
+            -3.246047,
+            123.197891,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 31
+        }
+      ]
+    },
+    {
+      "id": "mid_to_b",
+      "name": "Мид → B",
+      "side": "T",
+      "bots": 7,
+      "ratio": 0.65,
+      "start": [
+        -617.816223,
+        -516.206604,
+        78.03125,
+        13.794003,
+        40.232063
+      ],
+      "targets": [
+        [
+          -6.373291,
+          460.537109,
+          -0.5674360000000007,
+          -0.065985,
+          -109.917862
+        ],
+        [
+          3.289948,
+          825.978455,
+          -0.7605130000000031,
+          -0.461986,
+          -102.291748
+        ],
+        [
+          -127.926453,
+          875.373535,
+          -0.7334589999999963,
+          -0.791987,
+          -94.195839
+        ],
+        [
+          269.408,
+          679.719,
+          -29.537,
+          -3.542,
+          -143.784561
+        ],
+        [
+          365.967255,
+          433.468597,
+          -25.974379999999996,
+          -3.432,
+          -179.270935
+        ],
+        [
+          391.968384,
+          1477.01416,
+          -6.621699999999997,
+          -0.615998,
+          -118.669205
+        ],
+        [
+          542.314697,
+          1379.96875,
+          -60.516445,
+          -3.872021,
+          -131.180023
+        ],
+        [
+          335.96875,
+          726.031311,
+          -32.686047,
+          -3.234031,
+          173.541763
+        ],
+        [
+          128.377869,
+          1513.120728,
+          -32.959869,
+          -0.593993,
+          -91.760017
+        ],
+        [
+          94.028175,
+          1092.912231,
+          -32.96875,
+          0.681975,
+          -71.126457
+        ],
+        [
+          1093.78186,
+          1494.808594,
+          -144.235138,
+          -7.546029,
+          -160.636093
+        ],
+        [
+          988.393066,
+          1252.437378,
+          -88.96875,
+          -4.840028,
+          177.957458
+        ],
+        [
+          -137.105103,
+          1669.597778,
+          26.03125,
+          7.809942,
+          -32.287983
+        ],
+        [
+          -170.869873,
+          1477.45874,
+          26.03125,
+          11.329933,
+          7.88522
+        ],
+        [
+          -317.814819,
+          1973.302246,
+          24.565758000000002,
+          -5.5e-05,
+          -59.42844
+        ],
+        [
+          -413.756714,
+          1184.022949,
+          59.03125,
+          7.083909,
+          48.868874
+        ],
+        [
+          -152.031799,
+          2437.001953,
+          61.03125,
+          4.905872,
+          -90.932663
+        ],
+        [
+          -305.254761,
+          1005.031799,
+          59.03125,
+          3.563912,
+          71.969109
+        ],
+        [
+          -160.031311,
+          1005.03125,
+          59.03125,
+          2.385999,
+          90.62513
+        ],
+        [
+          -475.96875,
+          1324.96875,
+          151.031265,
+          21.064024,
+          2.47078
+        ],
+        [
+          -884.93689,
+          1071.098145,
+          34.03125,
+          -2.035985,
+          13.976328
+        ],
+        [
+          -980.29541,
+          1183.662964,
+          34.03125,
+          -1.573985,
+          0.511814
+        ],
+        [
+          -1550.170776,
+          672.76123,
+          37.03125,
+          -0.121989,
+          30.277584
+        ],
+        [
+          -1873.682861,
+          170.378128,
+          57.03125,
+          1.374016,
+          42.135674
+        ],
+        [
+          -1209.443359,
+          696.402283,
+          -2.7490730000000028,
+          -3.025973,
+          47.520607
+        ],
+        [
+          -1588.643799,
+          219.27211,
+          -0.7629170000000016,
+          -1.441985,
+          52.110104
+        ],
+        [
+          -982.186096,
+          599.920166,
+          -4.462288000000001,
+          -3.949944,
+          76.332886
+        ],
+        [
+          -858.916443,
+          349.927948,
+          -56.96875,
+          -7.425941,
+          91.424965
+        ],
+        [
+          -704.968689,
+          496.915009,
+          37.647400000000005,
+          -0.737959,
+          108.474899
+        ],
+        [
+          -578.878845,
+          496.915161,
+          37.65451,
+          -0.121959,
+          121.894844
+        ],
+        [
+          -1329.105347,
+          900.031372,
+          -0.96875,
+          -4.191971,
+          13.245088
+        ],
+        [
+          -578.914307,
+          947.230469,
+          37.040313999999995,
+          0.164031,
+          -173.548874
+        ],
+        [
+          -1330.707886,
+          1268.999268,
+          0.12213099999999599,
+          -2.651986,
+          -44.878887
+        ],
+        [
+          -1173.059814,
+          250.030273,
+          -20.492409000000002,
+          -4.257982,
+          61.16106
+        ],
+        [
+          -1276.98999,
+          1645.735229,
+          47.03125,
+          3.288075,
+          -76.07103
+        ],
+        [
+          -1143.773926,
+          1794.179565,
+          47.03125,
+          2.34208,
+          -90.481163
+        ],
+        [
+          -1063.907959,
+          1563.969604,
+          -31.96875,
+          -1.881922,
+          -101.459045
+        ],
+        [
+          -1713.721191,
+          -96.032043,
+          31.03125,
+          2.605959,
+          68.202774
+        ],
+        [
+          -1309.226318,
+          -494.135742,
+          95.03125,
+          5.993922,
+          112.387932
+        ],
+        [
+          -1794.001343,
+          445.954468,
+          57.03125,
+          13.869938,
+          -44.648464
+        ],
+        [
+          -1441.251099,
+          109.960838,
+          -0.96875,
+          -0.188036,
+          140.406967
+        ]
+      ],
+      "guide": [
+        [
+          -316.783447,
+          -278.686401,
+          9.264304999999993
+        ],
+        [
+          -129.260315,
+          -96.794922,
+          9.173057999999997
+        ],
+        [
+          -94.157715,
+          541.639893,
+          9.254929000000004
+        ],
+        [
+          -85.657898,
+          811.262573,
+          9.266541000000004
+        ],
+        [
+          65.293701,
+          822.904724,
+          9.743758999999997
+        ],
+        [
+          123.785355,
+          826.821228,
+          -20.836910000000003
+        ],
+        [
+          233.967178,
+          915.798706,
+          -22.96875
+        ],
+        [
+          236.821304,
+          1564.124756,
+          -22.96875
+        ],
+        [
+          10.018292,
+          1566.72644,
+          -18.362885
+        ],
+        [
+          -78.523315,
+          1567.239868,
+          33.748833000000005
+        ],
+        [
+          -134.185913,
+          1559.838501,
+          36.03125
+        ],
+        [
+          -215.241333,
+          1458.411377,
+          36.03125
+        ],
+        [
+          -216.57605,
+          1371.014282,
+          68.126671
+        ],
+        [
+          -245.365845,
+          1113.255737,
+          69.595459
+        ],
+        [
+          -536.214783,
+          1122.332397,
+          65.864967
+        ],
+        [
+          -593.05072,
+          1119.915771,
+          41.640793
+        ],
+        [
+          -899.506897,
+          1115.138428,
+          44.03125
+        ],
+        [
+          -963.831116,
+          919.307739,
+          44.03125
+        ],
+        [
+          -1020.299011,
+          884.351929,
+          13.122314000000003
+        ],
+        [
+          -1715.333252,
+          227.332855,
+          8.032093000000003
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/mid_to_b.txt"
+    },
+    {
+      "id": "water_to_b",
+      "name": "Вода → B",
+      "side": "T",
+      "bots": 8,
+      "ratio": 0.6,
+      "start": [
+        532.429199,
+        -1445.558838,
+        2.03125,
+        3.277905,
+        83.888344
+      ],
+      "targets": [
+        [
+          -31.825989,
+          -166.655884,
+          -0.8082279999999997,
+          0.374009,
+          -47.311642
+        ],
+        [
+          1384.335083,
+          -191.396057,
+          -32.96875,
+          -1.583988,
+          -141.331421
+        ],
+        [
+          837.968506,
+          -763.856323,
+          -12.96875,
+          -0.198005,
+          -176.836121
+        ],
+        [
+          223.211945,
+          -711.968628,
+          -1.6672360000000026,
+          0.769995,
+          -1.570207
+        ],
+        [
+          836.966553,
+          -167.290894,
+          -94.870346,
+          -11.395953,
+          -87.915321
+        ],
+        [
+          763.93,
+          742.018,
+          -150.9,
+          -5.98395,
+          -84.298759
+        ],
+        [
+          707.340576,
+          40.107849,
+          -152.96875,
+          -14.211916,
+          -68.062874
+        ],
+        [
+          743.03125,
+          -255.968689,
+          -93.837891,
+          -17.643951,
+          -41.222706
+        ],
+        [
+          532.873169,
+          218.380478,
+          -189.83093300000002,
+          -9.613894,
+          -47.932587
+        ],
+        [
+          1314.039429,
+          900.810303,
+          -152.96875,
+          -0.197892,
+          -121.061119
+        ],
+        [
+          495.969482,
+          105.920731,
+          -152.204453,
+          -1.319905,
+          -23.006413
+        ],
+        [
+          -42.605591,
+          275.795868,
+          -0.03975699999999449,
+          10.736091,
+          -19.082792
+        ],
+        [
+          -446.967773,
+          305.972565,
+          -120.96875,
+          0.462118,
+          -13.332953
+        ],
+        [
+          -699.050232,
+          181.141632,
+          -96.96875,
+          1.958114,
+          -6.072937
+        ],
+        [
+          -789.972046,
+          83.007957,
+          -94.958015,
+          2.266199,
+          -0.008078
+        ],
+        [
+          165.591415,
+          32.185253,
+          -152.96875,
+          0.395853,
+          1.65421
+        ],
+        [
+          128.031311,
+          355.96875,
+          -116.96875,
+          3.652033,
+          -22.700912
+        ],
+        [
+          1251.968506,
+          166.222397,
+          -146.96875,
+          0.132247,
+          -174.189133
+        ],
+        [
+          1319.146729,
+          571.968628,
+          -0.96875,
+          10.626206,
+          -146.463608
+        ],
+        [
+          -863.8927,
+          331.914398,
+          -56.96875,
+          7.414017,
+          -31.202883
+        ],
+        [
+          -904.186401,
+          426.382599,
+          -17.141098,
+          10.889994,
+          -37.766769
+        ],
+        [
+          -1584.494141,
+          757.114258,
+          37.03125,
+          6.512003,
+          -30.431614
+        ],
+        [
+          -1156.738159,
+          663.123718,
+          -4.96875,
+          6.467999,
+          -44.445862
+        ],
+        [
+          -596.151917,
+          419.968506,
+          -71.743881,
+          5.719989,
+          -90.264687
+        ],
+        [
+          -1196.103149,
+          409.216827,
+          -7.96875,
+          6.798007,
+          -15.397843
+        ],
+        [
+          -1197.817505,
+          324.47818,
+          -7.96875,
+          5.324015,
+          -1.71384
+        ],
+        [
+          -876.03125,
+          250.031342,
+          -56.96875,
+          0.835851,
+          65.474411
+        ],
+        [
+          -984.827881,
+          776.031494,
+          -4.462288000000001,
+          5.45604,
+          -76.982285
+        ],
+        [
+          -1004.057068,
+          1073.739746,
+          34.03125,
+          6.006039,
+          -80.128342
+        ],
+        [
+          -850.645386,
+          1100.49585,
+          34.282043,
+          5.478042,
+          -93.020248
+        ],
+        [
+          -1309.543091,
+          921.921509,
+          -0.96875,
+          1.738058,
+          -61.736118
+        ],
+        [
+          -738.222778,
+          947.241638,
+          34.03125,
+          4.598052,
+          -113.898102
+        ],
+        [
+          -578.893982,
+          947.245789,
+          37.393829,
+          3.916067,
+          -123.578117
+        ],
+        [
+          -1277.966309,
+          1680.37561,
+          47.03125,
+          2.266096,
+          -85.408195
+        ],
+        [
+          -1138.125244,
+          1774.427368,
+          47.03125,
+          2.332095,
+          -93.2183
+        ],
+        [
+          -1094.356323,
+          1563.968262,
+          -31.96875,
+          -1.671896,
+          -97.332047
+        ]
+      ],
+      "guide": [
+        [
+          598.092224,
+          -1022.42688,
+          -2.96875
+        ],
+        [
+          619.321228,
+          -720.374329,
+          -2.96875
+        ],
+        [
+          787.840637,
+          -575.458679,
+          -2.2631680000000003
+        ],
+        [
+          819.860779,
+          -553.068054,
+          -18.811107999999997
+        ],
+        [
+          875.546753,
+          -480.2547,
+          -22.96875
+        ],
+        [
+          860.571716,
+          -302.34137,
+          -22.96875
+        ],
+        [
+          797.6203,
+          -225.449524,
+          -82.698013
+        ],
+        [
+          793.575745,
+          -97.124817,
+          -86.96875
+        ],
+        [
+          788.725952,
+          -3.386169,
+          -140.327911
+        ],
+        [
+          750.243958,
+          63.45435,
+          -142.96875
+        ],
+        [
+          -266.099976,
+          109.98204,
+          -139.978683
+        ],
+        [
+          -319.725952,
+          117.824348,
+          -110.96875
+        ],
+        [
+          -523.932922,
+          114.253807,
+          -108.056129
+        ],
+        [
+          -569.49884,
+          118.545006,
+          -84.96875
+        ],
+        [
+          -654.970947,
+          116.263458,
+          -86.96875
+        ],
+        [
+          -731.082214,
+          208.010544,
+          -83.65419800000001
+        ],
+        [
+          -758.172058,
+          273.570038,
+          -46.96875
+        ],
+        [
+          -791.608276,
+          340.440033,
+          -46.96875
+        ],
+        [
+          -889.586914,
+          346.2052,
+          -46.96875
+        ],
+        [
+          -917.993652,
+          374.038757,
+          -42.242278999999996
+        ],
+        [
+          -996.073181,
+          461.147949,
+          9.411368999999993
+        ],
+        [
+          -1299.916016,
+          523.999146,
+          9.03125
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/water_to_b.txt",
+      "stanceAdjustments": [
+        {
+          "sourceIndex": 6,
+          "original": [
+            744.028564,
+            740.03125,
+            -152.96875,
+            -5.98395,
+            -84.298759,
+            1
+          ],
+          "status": "standing-cover",
+          "activeIndex": 6
+        }
+      ]
+    },
+    {
+      "id": "aggressive_a",
+      "name": "CT · пуш A Main",
+      "side": "CT",
+      "bots": 5,
+      "ratio": 1.0,
+      "start": [
+        1708.104004,
+        1302.153076,
+        -147.96875,
+        2.419996,
+        -112.080032
+      ],
+      "targets": [
+        [
+          1228.708008,
+          781.343262,
+          -152.96875,
+          -0.374025,
+          32.918098
+        ],
+        [
+          732.031311,
+          520.03125,
+          -152.96875,
+          -0.550001,
+          29.114126
+        ],
+        [
+          850.03125,
+          934.968933,
+          -189.833618,
+          -4.443919,
+          -11.453118
+        ],
+        [
+          536.428528,
+          44.032181,
+          -152.96875,
+          -0.132,
+          47.968475
+        ],
+        [
+          743.030457,
+          -91.002869,
+          -95.471313,
+          2.595989,
+          61.322701
+        ],
+        [
+          1181.103027,
+          136.028519,
+          -146.96875,
+          -0.616032,
+          91.059189
+        ],
+        [
+          1324.027466,
+          455.578308,
+          -0.96875,
+          21.075974,
+          122.752701
+        ],
+        [
+          1067.96875,
+          934.968689,
+          -189.833618,
+          -7.832019,
+          -38.463264
+        ],
+        [
+          1251.96875,
+          329.96875,
+          -146.96875,
+          0.307979,
+          172.714508
+        ],
+        [
+          857.238525,
+          -286.297852,
+          -39.447159,
+          11.792032,
+          91.974907
+        ],
+        [
+          477.772247,
+          136.209961,
+          -149.96875,
+          1.980023,
+          30.559662
+        ],
+        [
+          -789.96875,
+          52.031372,
+          -94.95815999999999,
+          2.640055,
+          8.477886
+        ],
+        [
+          -51.377686,
+          271.422424,
+          -0.629486,
+          11.154045,
+          -1.554152
+        ],
+        [
+          -446.780212,
+          305.968384,
+          -120.96875,
+          1.496019,
+          -2.830145
+        ],
+        [
+          128.03125,
+          355.969238,
+          -116.96875,
+          4.268032,
+          -13.786156
+        ]
+      ],
+      "guide": [
+        [
+          1518.539795,
+          903.931091,
+          -142.96875
+        ],
+        [
+          1457.918823,
+          868.480164,
+          -142.96875
+        ],
+        [
+          1194.876587,
+          865.914856,
+          -142.96875
+        ],
+        [
+          1143.628662,
+          751.41449,
+          -142.967163
+        ],
+        [
+          818.45874,
+          227.485809,
+          -136.96875
+        ],
+        [
+          676.558472,
+          89.54705,
+          -142.96875
+        ],
+        [
+          450.479584,
+          53.484539,
+          -142.96875
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/aggressive_a.txt"
+    },
+    {
+      "id": "aggressive_b",
+      "name": "CT · пуш B Main",
+      "side": "CT",
+      "bots": 6,
+      "ratio": 1.0,
+      "start": [
+        -910.157776,
+        828.94397,
+        35.11125,
+        7.788118,
+        -147.420319
+      ],
+      "targets": [
+        [
+          -1885.389404,
+          182.995529,
+          57.03125,
+          3.344005,
+          38.380936
+        ],
+        [
+          -1851.967529,
+          -25.891968,
+          31.03125,
+          1.319996,
+          49.636211
+        ],
+        [
+          -1723.835327,
+          -101.892456,
+          31.03125,
+          3.608003,
+          66.972153
+        ],
+        [
+          -1793.998779,
+          445.957092,
+          57.03125,
+          13.486023,
+          -43.870811
+        ],
+        [
+          -1469.162598,
+          -326.590027,
+          97.87771599999999,
+          8.140001,
+          101.292557
+        ],
+        [
+          -1228.127319,
+          -585.961609,
+          94.94503800000001,
+          5.170013,
+          114.30925
+        ],
+        [
+          -789.39679,
+          -604.548462,
+          72.835083,
+          2.354037,
+          133.912552
+        ],
+        [
+          -1016.03125,
+          69.968719,
+          17.321602,
+          0.880038,
+          178.82811
+        ],
+        [
+          -1267.967896,
+          -308.335938,
+          2.945235999999994,
+          -0.417709,
+          89.957001
+        ],
+        [
+          -1159.968506,
+          -649.114624,
+          63.03125,
+          3.388103,
+          93.964569
+        ],
+        [
+          -988.566162,
+          -1122.39209,
+          63.03125,
+          4.466102,
+          93.920441
+        ],
+        [
+          -1222.967041,
+          -984.988647,
+          63.03125,
+          0.880102,
+          46.576481
+        ],
+        [
+          -605.0,
+          -630.955811,
+          63.03125,
+          1.958113,
+          167.172699
+        ]
+      ],
+      "guide": [
+        [
+          -1089.10498,
+          828.150024,
+          5.03125
+        ],
+        [
+          -1231.739502,
+          760.467407,
+          9.03125
+        ],
+        [
+          -1658.747681,
+          255.971771,
+          9.536934000000002
+        ],
+        [
+          -1095.831543,
+          -279.67627,
+          9.139778000000007
+        ]
+      ],
+      "origin": "https://github.com/lengran/OpenPrefirePrac/blob/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis/aggressive_b.txt"
+    }
+  ],
+  "origin": {
+    "lineups": "https://github.com/ReneRebsdorf/CS2-annotations/blob/f6b2b17dac00f8167e7226b7029f1f4c0f4ceabe/local/de_anubis/de_anubis.txt",
+    "routes": "https://github.com/lengran/OpenPrefirePrac/tree/44fb66eab70fb3b1b7112ed3c30cc68fb977dd26/maps/de_anubis",
+    "license": "MIT",
+    "localLineupsSHA256": "958b8857dbac054400241c5ef93d040a5706365a96b0df6ad8f07971989851d5",
+    "omittedWithoutDestination": []
+  }
+}
